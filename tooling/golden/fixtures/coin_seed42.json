@@ -1,0 +1,191 @@
+{
+  "method": "coin",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    7,
+    6,
+    8,
+    7,
+    7,
+    7
+  ],
+  "mutating_positions": [
+    2
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 4,
+      "yin_count": 2,
+      "yang_pct": 67,
+      "yin_pct": 33,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 5,
+      "yin_count": 1,
+      "yang_pct": 83,
+      "yin_pct": 17,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": {
+    "ti_trigram": "Qian",
+    "ti_element": "Metal",
+    "ti_position": "upper",
+    "yong_trigram": "Zhen",
+    "yong_element": "Wood",
+    "present_relation": {
+      "code": "TiKeYong",
+      "label": "Maîtrise Active (Corps contrôle Usage)",
+      "valence": "Favorable"
+    },
+    "outcome_relation": {
+      "transformed_yong_trigram": "Dui",
+      "transformed_yong_element": "Metal",
+      "code": "BiHe",
+      "label": "Harmonie (Même Élément)",
+      "valence": "Favorable"
+    },
+    "seasonal_strength": {
+      "season": "Hiver",
+      "ti_element": "Metal",
+      "state": "Xiu (Repos)"
+    }
+  },
+  "primary": {
+    "number": 25,
+    "pinyin": "Wu Wang",
+    "title": "Without Falsehood",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "nuclear": {
+    "number": 53,
+    "pinyin": "Jian",
+    "title": "Developing Gradually",
+    "lower_trigram": "Gen (Mountain / Montagne)",
+    "upper_trigram": "Xun (Wind / Bois-Vent)",
+    "bits": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "transformed": {
+    "number": 10,
+    "pinyin": "Lü",
+    "title": "Fulfillment",
+    "lower_trigram": "Dui (Lake / Lac)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "opposite": {
+    "number": 46,
+    "pinyin": "Sheng",
+    "title": "Growing Upward",
+    "lower_trigram": "Xun (Wind / Bois-Vent)",
+    "upper_trigram": "Kun (Earth / Terre)",
+    "bits": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "inverse": {
+    "number": 26,
+    "pinyin": "Da Xü",
+    "title": "Great Accumulation",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Gen (Mountain / Montagne)",
+    "bits": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 2,
+      "polarity": "Yin",
+      "mutating": true,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": 5
+    },
+    {
+      "position": 3,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 6
+    },
+    {
+      "position": 4,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 5,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": 2
+    },
+    {
+      "position": 6,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 3
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "1 trait mutant (position 2) : lire ce trait exact dans l'hexagramme primaire.",
+    "selected_texts": [
+      {
+        "source": "Hex 25 Line 2 (Second Six)",
+        "verse": "Not counting on the harvest while plowing,\nNor on the results while tilling.\nThen, favorable to have somewhere to go.\nNot counting on the harvest while plowing.\nOne does not aim for wealth.",
+        "commentary": "The second line is a yin element at a yin place. Its attribute is yielding and\nresponding, central and correct. One at this position is able to align with the will\nof Heaven and acts in harmony with Nature. She does not count on the harvest\nwhile plowing nor on the results while recultivating old soil. This is the true\nspirit of Without Falsehood. With this attitude of pursuing the truth, there will be\nadvantage in any direction."
+      }
+    ]
+  }
+}

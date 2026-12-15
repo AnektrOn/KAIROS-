@@ -1,0 +1,7 @@
+{
+  "input": {
+    "moi": { "r": 0.55, "theta": 0.1, "weight": 1 },
+    "enjeu": { "r": 0.8, "theta": 1.2, "weight": 1.1 },
+    "tension": { "r": 0.35, "theta": 2.5, "weight": 1.8 }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "method": "manual",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    6,
+    7,
+    7,
+    7,
+    8,
+    7
+  ],
+  "mutating_positions": [
+    1
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 4,
+      "yin_count": 2,
+      "yang_pct": 67,
+      "yin_pct": 33,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 5,
+      "yin_count": 1,
+      "yang_pct": 83,
+      "yin_pct": 17,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": {
+    "ti_trigram": "Li",
+    "ti_element": "Fire",
+    "ti_position": "upper",
+    "yong_trigram": "Xun",
+    "yong_element": "Wood",
+    "present_relation": {
+      "code": "YongShengTi",
+      "label": "Soutien Naturel (Usage nourrit Corps)",
+      "valence": "Très Favorable"
+    },
+    "outcome_relation": {
+      "transformed_yong_trigram": "Qian",
+      "transformed_yong_element": "Metal",
+      "code": "TiKeYong",
+      "label": "Maîtrise Active (Corps contrôle Usage)",
+      "valence": "Favorable"
+    },
+    "seasonal_strength": {
+      "season": "Hiver",
+      "ti_element": "Fire",
+      "state": "Si (Éteint)"
+    }
+  },
+  "primary": {
+    "number": 50,
+    "pinyin": "Ding",
+    "title": "Establishing the New",
+    "lower_trigram": "Xun (Wind / Bois-Vent)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "nuclear": {
+    "number": 43,
+    "pinyin": "Guai",
+    "title": "Eliminating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "transformed": {
+    "number": 14,
+    "pinyin": "Da You",
+    "title": "Great Harvest",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "opposite": {
+    "number": 3,
+    "pinyin": "Zhun",
+    "title": "Beginning",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Kan (Water / Eau)",
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "inverse": {
+    "number": 49,
+    "pinyin": "Ge",
+    "title": "Abolishing the Old",
+    "lower_trigram": "Li (Fire / Feu)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yin",
+      "mutating": true,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 4
+    },
+    {
+      "position": 2,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": 5
+    },
+    {
+      "position": 3,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 4,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 1
+    },
+    {
+      "position": 5,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": 2
+    },
+    {
+      "position": 6,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "1 trait mutant (position 1) : lire ce trait exact dans l'hexagramme primaire.",
+    "selected_texts": [
+      {
+        "source": "Hex 50 Line 1 (Initial Six)",
+        "verse": "Sacrificial vessel, toes upside down.\nFavorable to get out the stale stuff.\nTake a concubine to obtain a son.\nNo fault.\nSacrificial vessel, toes upside down.\nThis is not contrary to the truth.\nFavorable to get out the stale stuff.\nIt is to follow the noble.",
+        "commentary": "The bottom line represents the beginning of the new order. The first thing to do\nis to abolish the old system. An upside-down sacrificial vessel with its toes\nupturned indicates that a firm decision has been made to purge the old order\nthoroughly. Generally, overturning a sacrificial vessel is not auspicious.\nHowever, the bottom line represents the beginning—the food is not yet cooked.\nOverturning the vessel helps eliminate the stale stuff. A bad thing is turned to a\ngood end.\nThe lower gua is Xun , which represents an eldest daughter. After the\nbottom line alternates from yin to yang, the lower gua becomes Qian, a male. A\nmarriage is employed as an image. Because the sacrificial vessel is not upright, a\nconcubine, instead of a wife, is used as a symbol. In ancient times, taking\nconcubines was allowed, though it was considered a cause of family trouble.\nOnly for the purpose of trying to have a son was the practice considered\nacceptable. The yin element at the bottom corresponds to the solid line at the\nfourth place, which represents a noble person. Thus, Confucius’s Commentary\non the Yao Text says,\n“It is to follow the noble.\n”\nIn terms of the historical background, this gua is a continuation of the\npreceding gua. The preceding gua relates to the abolishing of the old system led\nby King Wen. This gua discusses establishing a new system after the victory.\nThe first step is to overturn the old system and then employ a new staff.\nConcubines represent personnel of the higher ranks of the Shang dynasty. The\nsons represent their followers. The policy of the Zhou dynasty was to use those\nwho worked for the Shang dynasty in the new order. In this way, stability and\nunity could be obtained."
+      }
+    ]
+  }
+}

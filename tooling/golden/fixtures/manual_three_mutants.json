@@ -1,0 +1,174 @@
+{
+  "method": "manual",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    9,
+    7,
+    8,
+    6,
+    7,
+    8
+  ],
+  "mutating_positions": [
+    1,
+    4
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": null,
+  "primary": {
+    "number": 60,
+    "pinyin": "Jie",
+    "title": "Restricting",
+    "lower_trigram": "Dui (Lake / Lac)",
+    "upper_trigram": "Kan (Water / Eau)",
+    "bits": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "nuclear": {
+    "number": 27,
+    "pinyin": "Yi",
+    "title": "Nourishing",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Gen (Mountain / Montagne)",
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "transformed": {
+    "number": 47,
+    "pinyin": "Kun",
+    "title": "Exhausting",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "opposite": {
+    "number": 56,
+    "pinyin": "Lü",
+    "title": "Traveling",
+    "lower_trigram": "Gen (Mountain / Montagne)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "inverse": {
+    "number": 59,
+    "pinyin": "Huan",
+    "title": "Dispersing",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Xun (Wind / Bois-Vent)",
+    "bits": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 4
+    },
+    {
+      "position": 2,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 3,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 4,
+      "polarity": "Yin",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 1
+    },
+    {
+      "position": 5,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 6,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "2 traits mutants (1, 4) : lire les deux traits, le trait supérieur (4) prime.",
+    "selected_texts": [
+      {
+        "source": "Hex 60 Line 4 (Fourth Six)",
+        "verse": "With ease, restriction.\nProsperous and smooth.\nThe prosperity and smoothness of restriction with ease.\nHe accepts the way of the one above.",
+        "commentary": "The fourth line is a correct yin element at a yin place. One at this place is gentle\nand docile. He follows the one at the supreme place, the fifth line, and\nunderstands the situation of restriction. So he accepts the restriction without\nhaving to make an effort."
+      },
+      {
+        "source": "Hex 60 Line 1 (Initial Nine)",
+        "verse": "Not going out of the inner courtyard.\nNo fault.\nNot going out of the inner courtyard.\nOne knows when his time is smooth\nAnd when it is obstructed.",
+        "commentary": "The bottom line is a yang element at a yang place. One at this place is able to\nstand out among his fellows. However, during a time of restriction, he\nunderstands that it is not yet appropriate for him to do so. So he restrains himself\nand acts cautiously, not going beyond the courtyard. There is no fault. This line\nsuggests that one should exercise restraint in what one says and be aware of what\none is doing."
+      }
+    ]
+  }
+}

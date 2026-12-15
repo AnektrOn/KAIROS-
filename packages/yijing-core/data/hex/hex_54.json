@@ -1,0 +1,60 @@
+{
+  "number": 54,
+  "pinyin": "Gui Mei",
+  "title": "Marrying Maiden",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Gui originally meant marrying a maiden to her husband’s house. Later on, its\nmeaning was extended to include return. Mei means a young maiden or a\nyounger sister. Thus, Gui Mei denotes a marrying maiden.\nSequence of the Gua: Through advancing and developing, surely one needs a\nhome to return to. Thus, after Developing Gradually, Marrying Maiden follows.\nWilhelm translates Gui Mei as The Marrying Maiden and Blofeld translates it as\nThe Marriageable Maiden. I also use the name Marrying Maiden.\nThe name of the gua is made up of two characters. The ideograph of the first\ncharacter, gui, consists of two parts. The upper left looks like two pennants with\na tassel at the top of a pole, held in the procession of a marrying maiden. The\nlower part is the ideograph zhi, representing “stop.\n” At the upper right is an\nimage of a hand with three fingers and an arm. The lower right is a picture of a\nhand-held broom. Taken together, these images describe the procession of a\nmarrying maiden. It stops at the groom’s house, where the maiden will take\ncharge of the household, as symbolized by the holding of a broom. The\nideograph of the second character of the name is Mei, consisting of two parts.\nThe left side of the ideograph is an image of a maiden with a well-shaped bust.\nThe ideograph on the right provides the sound of the character.\nThis gua is the inverse of the preceding one, Developing Gradually.\nDeveloping and returning are opposite, but they complement each other. The\nstructure of the gua is Thunder above, Lake below. In the I Ching,\nThunder represents an eldest son, and Lake represents a youngest daughter. This\npicture brought to mind a young maiden going to the groom’s house to be his\nwife. King Wen’s Decision on the Gua says,\n“Marrying Maiden. Moving\nforward: misfortune. Nothing is favorable.\n” Marriage should be one of the most\nauspicious events in one’s life. Why does it bring misfortune in this gua?\nIt is said that the marriage system originated with the Yellow Emperor,\nHuang-di (twenty-seventh century B.C.), who had nine wives. Eight of them\nwere chosen by his first wife. At the time of the Zhou dynasty this system was\nstill practiced. When the elder sister got married, frequently, a younger sister\nwould be assigned as the second wife. Sometimes more than one younger sister\nwould be brought into the marriage. This gua speaks of the marriage of a\nyounger sister as a junior wife. The role of a second wife was to be a concubine;\nshe had no primary power in the household. The second wife had to be totally\nsubmissive to the first wife, or else there would be a power struggle in the\nhousehold. The situation was not always happy. In Chinese literature, a\nconcubine often symbolizes an official of secondary importance or the state of\nbeing out of favor. It is one who must obey what his superior says even when it\nopposes his own will.",
+  "decision": "Marrying Maiden.\nMoving forward: misfortune.\nNothing is favorable.",
+  "commentary_decision": "Marrying Maiden\nExposes the relation between Heaven and Earth.\nIf Heaven and Earth do not unite,\nAll beings fail to flourish.\nMarrying Maiden\nRepresents the end and beginning of human relations.\nJoy with movement,\nMarrying off a young maiden.\nMoving forward: misfortune;\nPlaces are not correct.\nNothing is favorable;\nYieldings are mounted on the firms.",
+  "commentary_symbol": "Thunder over Lake.\nAn image of Marrying Maiden.\nIn correspondence with this,\nThe superior person persists in the everlasting relationship\nAnd avoids anything that would hurt the harmony.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Nine",
+      "verse": "Marrying maiden as a junior wife.\nLame on one leg,\nStill able to walk.\nMoving forward: good fortune.\nMarrying maiden as a junior wife.\nTwo sisters marry one husband.\nIt is a common practice.\nLame on one leg.\nGood fortune for still being able to walk,\nBecause they help each other.",
+      "alternates_to": 40,
+      "commentary_header": "(1) Initial Nine. Marrying Maiden alternates to Relief (40)",
+      "commentary": "The bottom line is a yang element at the lowest place. It does not correspond to\nthe yang element at the fourth place since they are both yang. This symbolizes a\nyounger sister following the elder sister into marriage as a junior wife, a\ncommon practice in ancient times. As a junior wife she is likened to a lame\nperson who is still able to walk. This system of marriage is, of course, not\nsuitable to the present day, but the message is that one should act in accord with\none’s position. Mutual help brings harmony and good fortune."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Nine",
+      "verse": "Blind in one eye,\nStill able to see.\nFavorable to be steadfast and upright.\nA solitary person.\nFavorable for a solitary person to be steadfast and upright;\nThe everlasting principle does not change.",
+      "alternates_to": 51,
+      "commentary_header": "(2) Second Nine. Marrying Maiden alternates to Taking Action (51)",
+      "commentary": "The second line is still in a lower place. The bottom line is a lame person who is\nstill able to walk. This one is blind in one eye but still able to see. They are in a\nsimilar situation. But this line is a yang element in the center, symbolizing a firm\nand strong character. Although he is in a gloomy situation, he remains steadfast.\nIt is advisable to keep one’s self-confidence and to look forward positively."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Six",
+      "verse": "Marrying maiden is waiting.\nReturns back as a junior wife.\nMarrying maiden is waiting.\nShe is not in an appropriate place.",
+      "alternates_to": 34,
+      "commentary_header": "(3) Third Six. Marrying Maiden alternates to Great Strength (34)",
+      "commentary": "The third line is a yin element at a yang place, neither central nor correct. It does\nnot correspond to the topmost yin element. Under these conditions, one at this\nplace can do nothing but wait. It is better to return home; she can be married as a\njunior wife. This line shows that those who are in subordinate positions are still\nable to make contributions."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Nine",
+      "verse": "Marrying maiden stays unmarried,\nMarrying late—the proper time.\nThe decision of staying unmarried\nIs to wait for the proper person.",
+      "alternates_to": 19,
+      "commentary_header": "(4) Fourth Nine. Marrying Maiden alternates to Approaching (19)",
+      "commentary": "The fourth line is a yang element at a yin place. It does not correspond to the\nyang element at the bottom. The Yao Text says,\n“Marrying maiden stays\nunmarried, marrying late—the proper time.\n” In other words, she waits for the\nright person. The message of this line is that when one plans an important\nundertaking, one should carefully consider all the possibilities and take no hasty\naction."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Six",
+      "verse": "King Yi married off his sister.\nHer garment was not as gorgeous as that of the junior wife.\nThe moon was nearly full.\nGood fortune.\nKing Yi married off his younger sister.\nHer garment did not look as gorgeous as that of the junior wife.\nShe is in the central place.\nShe values noble character more than ornaments.",
+      "alternates_to": 58,
+      "commentary_header": "(5) Fifth Six. Marrying Maiden alternates to Joyful (58)",
+      "commentary": "The Yao Text says,\n“King Yi married off his sister.\n” This topic also appears at\nthe fifth line of Advance (11) . King Yi was a king of the Shang dynasty. This\nline is a yin element at the fifth place, the place for a king. Here it represents a\nking’s sister. It corresponds to the yang element at the second place and\nsymbolizes that the king has married his sister to his subordinate. This yin\nelement is in a central place, indicating one who is gentle and docile. Her virtue\nis as brilliant as the full moon. It is not necessary for her to put on gorgeous\nclothes to show her prestige. For this reason her garment does not look as\ngorgeous as that of her maid attendant, who accompanies her to marry her\nhusband as a junior wife. This line, the host of the gua, tells us that one should\nvalue spirituality more than materialism."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Six",
+      "verse": "The woman holds a basket:\nNo fruits.\nThe man sacrifices a goat:\nNo blood.\nNothing is favorable.\nThe yielding line at the top has no fruits.\nShe holds an empty basket.\nSIGNIFICANCE\nThis gua takes the image of a marriage to show the human relationship between\na couple. The foundation of all marriage is love. Caring, concern, and mutual\nunderstanding are the essential elements of a harmonious and happy marriage. If\nmarried life is not harmonious, how can it be happy? In ancient times, for two\nsisters to marry one husband was common. In such a case, the elder sister\nbecame the wife, and the younger sister naturally stayed in a secondary position.\nShe helped the elder sister manage the household. They loved each other and\nsupported each other. In such an atmosphere, the family life could be\nharmonious. While the system is out of date, the principle of cultivating and\nmaintaining a harmonious relationship is still useful.\nIn ancient Chinese literature the relationship between a husband and a wife\nwas used as an analogy to describe the relationship between a king and an\nofficial. In the preceding gua, King Wen used the image of a marrying maiden to\ndescribe the relationship between himself and the Lord of Heaven. He was\nassigned a mission to overthrow the tyrant and rescue the people from the\ntyrant’s cruel rule. In this gua King Wen employed the image of marriage to\ndescribe his relationship with the tyrant.\nDuring King Wen’s sitting in stillness he recalled the situation when he was\nworking in the tyrant’s court. It was exactly like that of a marrying maiden. He\nhad no initial power in the court. Any advance would bring misfortune; nothing\nwas favorable. The Duke of Zhou tells about King Wen’s problems with the\ncourt. King Wen maintained his gentleness and docility. He acted with humility\n—even his garment did not look as gorgeous as that of the attendants.",
+      "alternates_to": 38,
+      "commentary_header": "(6) Top Six. Marrying Maiden alternates to Diversity (38)",
+      "commentary": "The Yao Text says,\n“The woman holds a basket: no fruits. The man sacrifices a\ngoat: no blood. Nothing is favorable.\n” In ancient wedding ceremonies, the bride\ncarried a basket of fruits as a gift for her father-in-law and mother-in-law. The\ngroom killed a goat to offer its blood in sacrifice to the ancestors, and the meat\nwas used for the feast. This line is a yin element at a yin place. It represents a\nmaiden with a weak character in a bad situation. It does not correspond to the yin\nelement at the third place. Either she cannot find the right person or she is\nengaged but cannot marry or she can be married but the marriage is not good.\nThere are no fruits in the basket and no blood from the sacrificed goat. These are\nbad omens. Partners, whether in marriage or in business, should be truthful and\nsincere. Otherwise, trouble awaits.\n55"
+    }
+  }
+}

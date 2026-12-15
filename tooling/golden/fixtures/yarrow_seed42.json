@@ -1,0 +1,191 @@
+{
+  "method": "yarrow",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    7,
+    6,
+    8,
+    8,
+    8,
+    7
+  ],
+  "mutating_positions": [
+    2
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 2,
+      "yin_count": 4,
+      "yang_pct": 33,
+      "yin_pct": 67,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": {
+    "ti_trigram": "Gen",
+    "ti_element": "Earth",
+    "ti_position": "upper",
+    "yong_trigram": "Zhen",
+    "yong_element": "Wood",
+    "present_relation": {
+      "code": "YongKeTi",
+      "label": "Pression Extérieure (Usage contrôle Corps)",
+      "valence": "Défavorable / Test"
+    },
+    "outcome_relation": {
+      "transformed_yong_trigram": "Dui",
+      "transformed_yong_element": "Metal",
+      "code": "TiShengYong",
+      "label": "Dépense d'Énergie (Corps nourrit Usage)",
+      "valence": "Vigilance"
+    },
+    "seasonal_strength": {
+      "season": "Hiver",
+      "ti_element": "Earth",
+      "state": "Qiu (Prisonnier)"
+    }
+  },
+  "primary": {
+    "number": 27,
+    "pinyin": "Yi",
+    "title": "Nourishing",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Gen (Mountain / Montagne)",
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "nuclear": {
+    "number": 2,
+    "pinyin": "Kun",
+    "title": "Responding",
+    "lower_trigram": "Kun (Earth / Terre)",
+    "upper_trigram": "Kun (Earth / Terre)",
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "transformed": {
+    "number": 41,
+    "pinyin": "Sun",
+    "title": "Decreasing",
+    "lower_trigram": "Dui (Lake / Lac)",
+    "upper_trigram": "Gen (Mountain / Montagne)",
+    "bits": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "opposite": {
+    "number": 28,
+    "pinyin": "Da Guo",
+    "title": "Great Exceeding",
+    "lower_trigram": "Xun (Wind / Bois-Vent)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "inverse": {
+    "number": 27,
+    "pinyin": "Yi",
+    "title": "Nourishing",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Gen (Mountain / Montagne)",
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 4
+    },
+    {
+      "position": 2,
+      "polarity": "Yin",
+      "mutating": true,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 3,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 6
+    },
+    {
+      "position": 4,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 1
+    },
+    {
+      "position": 5,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 6,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 3
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "1 trait mutant (position 2) : lire ce trait exact dans l'hexagramme primaire.",
+    "selected_texts": [
+      {
+        "source": "Hex 27 Line 2 (Second Six)",
+        "verse": "Turning upside down,\nSeeking nourishment.\nContrary to normal.\nFrom the hill, seeking nourishment.\nMoving forward: misfortune.\nSecond six, moving forward: misfortune.\nMoving forward without friends’ support.",
+        "commentary": "The yielding line at the second place represents a person who cannot live\nindependently. At first she seeks nourishment from the one below, at the bottom\nline. They are complementary yin and yang. Yet seeking nourishment from a\nperson below is contrary to what is normal. Then she tries to seek nourishment\nfrom the one above, at the top place. They are also complementary yin and yang.\nBut the one at the uppermost place is too high to reach—they do not correspond\nwith each other. It is like seeking nourishment from a hill while staying on the\nplain; not realistic. It is better to be independent."
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "number": 6,
+  "pinyin": "Song",
+  "title": "Contention",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "In Chinese, Song means to dispute, to demand justice, or to bring a case to the\ncourt because there is contention. Both Wilhelm and Blofeld translate Song as\nConflict. In this book it is termed Contention. This gua is the inverse of the\npreceding gua, Needing.\nSequence of the Gua: Needing, scrambling for food, contention is certain to\narise. Thus, after Needing, Contention follows.\nThe ideograph of Song is a unification of two characters, speech and public. The\nleft side of the ideograph is a picture of a person’s face with an open mouth at\nthe bottom, representing the act of speaking bluntly. The right side consists of\ntwo parts. The upper part is made up of two strokes—one to the left and the\nother to the right—presenting a picture of going in opposite directions and being\nequally divided. The lower part of the ideograph is the ancient character for self.\nWhen the upper part and the lower part are put together, the symbol represents\nthe act of opposing selfishness and being fair. Joining the parts of the ideograph\ncreates a vivid picture of someone bringing a case to a public place and speaking\nout bluntly, asking for justice.\nThe upper gua is Heaven, air ascending upward; the lower gua is Water,\nliquid flowing downward. The image is of conflict and contention. Water\nsymbolizes dangerous and mean intention, and Heaven symbolizes a strong and\nfirm character.\nA person with these two characteristics inevitably will become involved in\nconflict and contention with other people. For these reasons, Contention is\nadopted as the name of the gua. The intention of the ancients was not to\nencourage contention, but rather to settle disputes with compromise. According\nto their experience, no perfectly satisfying result could be obtained at the end of\nany contention. Thus the Decision says,\n“Midpoint: good fortune. End:\nmisfortune.\n” The middle ground is the key for settling contention.",
+  "decision": "Contention.\nBe sincere and truthful,\nTruth is blocked.\nBe cautious.\nMidpoint: good fortune.\nEnd: misfortune.\nFavorable to see a great person,\nUnfavorable to cross great rivers.",
+  "commentary_decision": "Contention.\nStrength is above, danger below.\nDanger with strength produces contention.\nFacing contention\nBe faithful and confident.\nTruth is blocked. Be cautious.\nMidpoint: good fortune.\nThe firm comes and attains the central place.\nEnd: misfortune.\nIt is better not to let contention happen.\nFavorable to see a great person;\nThe central and correct is honored.\nUnfavorable to cross great rivers;\nThis would lead one to the abyss.",
+  "commentary_symbol": "Heaven and Water move in opposite directions.\nThere is contention.\nIn correspondence with this,\nThe superior person begins to make plans\nBefore he takes action.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Six",
+      "verse": "Do not persist in the case.\nA little dispute\nEnds in good fortune.\nDo not persist in the case.\nContention should not be long.\nA little dispute;\nTrue or false will be distinguished.",
+      "alternates_to": 10,
+      "commentary_header": "(1) Initial Six. Contention alternates to Fulfillment (10)",
+      "commentary": "The first line is a yin element at a yang place—incorrect and on the bottom. The\none in this position is weak. Although the line corresponds to the yang element\nat the fourth place, there is another yang element at the second place lying\nbetween and, fortunately, blocking them. They are not able to support each other\nto solve the problem. The one at the fourth place is firm and strong, willing to\nsupport from beginning to end. The advice is to lay low. Then, with a little\nassertion at the right time, the end will be good."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Nine",
+      "verse": "Unable to contend.\nReturn and escape.\nHis county of three hundred households:\nNo trouble.\nUnable to contend.\nRetreat and hide.\nIn an inferior position, contending against a superior one\nCauses your own trouble.",
+      "alternates_to": 12,
+      "commentary_header": "(2) Second Nine. Contention alternates to Hindrance (12)",
+      "commentary": "The second line is solid and firm. Being in the midst of the lower gua, Water\n(which symbolizes danger), it hints that the one in this place is self-willed and\nfond of contention. Although the line is firm and central, it is in the lower gua,\nan inferior condition. While this yang element represents the principal force of\nthe conflict, it is surrounded by yin elements above and below. This is a\ntroublesome situation (in the midst of Water) and not conducive to winning the\ndispute. Thus, Confucius says,\n“Retreat and hide.\n” The superior one is the yang\nelement at the fifth place, who is firm and strong, central and correct. A selfwilled person cannot win the fight against a central and correct person in a\nsuperior position."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Six",
+      "verse": "Living off ancestors’ inheritance.\nBeing steadfast: adversity;\nEnds in good fortune.\nProbably serving a king,\nClaim no credit.\nLiving off ancestors’ inheritance.\nFollowing the one at the top brings good fortune.",
+      "alternates_to": 44,
+      "commentary_header": "(3) Third Six. Contention alternates to Encountering (44)",
+      "commentary": "The third line is a yin element at a yang place, neither central nor correct. It lies\nbetween two solid lines suggesting there is no way to win a dispute in this\nsituation. It is better to bear the situation with patience and rely for one’s living\non the place gained and handed down by one’s ancestors owing to their virtue\nand merit. In ancient times, a high official obtained a manor from the court. The\nmanor was a hereditary property. In the I Ching, the third line sometimes\nsymbolizes one of the three dukes of ancient times who acted as a cabinet of\nadvisers to the king. The Yao Text thus says,\n“Living off ancestors’ inheritance.\n”\nThere is also a chance to serve the king."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Nine",
+      "verse": "Unable to contend.\nTurn back; submit to the truth.\nChanging one’s opinion:\nPeace.\nBeing steadfast and upright: good fortune.\nTurn back; submit to the truth.\nBrings peace.\nBe content with the truth;\nOne will not lose.",
+      "alternates_to": 59,
+      "commentary_header": "(4) Fourth Nine. Contention alternates to Dispersing (59)",
+      "commentary": "The fourth line is a yang element at a yin place, the bottom of the upper gua. Its\nplace is neither central nor correct. At this place, it is not favorable to be\ninvolved in contention. Because this yang element is at a yin place, it is able to\nneutralize its usually firm and strong attributes. There is the potential to turn\nback and change one’s original opinion. So doing will bring peace."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Nine",
+      "verse": "Dealing with contention.\nSupreme good fortune.\nDealing with contention; supreme good fortune.\nOne is in the central and correct position.",
+      "alternates_to": 64,
+      "commentary_header": "(5) Fifth Nine. Contention alternates to Not Yet Fulfilled (64)",
+      "commentary": "The fifth line is in the superior place. It is a yang element at a yang place, central\nand correct. In the I Ching, a central place represents a position of impartiality\nand justice. One at this place bears the qualities of fairness, justice, and\nreasonableness, qualities that are crucially important in dealing with contention.\nConsequently, these qualities bring supreme good fortune."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Nine",
+      "verse": "Probably a leather belt is given with honor.\nBy the end of the morning—\nThrice taken away.\nTo obtain distinction through contention\nIs not worthy of respect.\nSIGNIFICANCE\nThe theme of the gua expounds the truth of avoiding contention. In human life\nconflict between differing opinions or interests arises everywhere. According to\nthe ancient Chinese, contention, whether one wins or loses, is not enjoyable. It is\nbetter to solve the problem rather than let it develop to the point of contention. If\none knows how to stop a fight before it goes too far, one would be able to remain\nin a trouble-free position in any situation. Generally, dispute arises from one’s\nmean intention and overly self-willed conduct—lacking flexibility in considering\nother people’s situations. The ancient sages advocate seeking common ground,\nnot voicing differences. This is the way to avoid contention.\nThe host of the gua is the solid line at the fifth place, representing an\narbitrator appointed by two parties to settle a dispute. The fifth line is solid, firm,\nand strong and also in the central place of the upper gua. It indicates that an\nhonest person is in a position to be honored and is able to maintain a neutral\nstand in solving the problem. The other five lines, either yielding or solid,\nrepresent persons involved in the disagreement. Confucius’s Commentary on the\nDecision here says,\n“Favorable to see a great person; the central and correct is\nhonored.\n”\nThis gua tells us that, as the strength and population of the state of Zhou\ngrew respectively stronger and larger, contentions arose among the people. King\nWen gave instructions that in facing contention one should remain sincere and\nfaithful. When truth is blocked, one should be cautious. Solving the dispute at\nthe midpoint would bring good fortune. Holding on to the contention through to\nthe end would invite bad fortune. In the Yao Text, the Duke of Zhou wrote about\nthe struggle between King Wen and the Tyrant of Shang. King Wen served at the\ncourt of Shang but was greatly dissatisfied with the tyrannical administration of\nthe Shang dynasty. He pleaded with the tyrant to stop the cruel punishment of the\npeople, but his pleas went unheeded. King Wen pleaded again. This time he\nupset the tyrant and stirred up trouble. He retreated and hid without trouble in his\nlittle state of only three hundred households. Later on, King Wen was asked to\nserve at the court again, but he could still do nothing to stop the tyrant’s brutality.\nMaking peace with the reality of the situation, he kept quiet while accumulating\nhis strength and preparing to overthrow the tyrant. In this way he brought peace\nand gained supreme good fortune. At last, a leather belt was given to him with\nhonor, but the Tyrant of Shang was still suspicious of King Wen, changed his\nmind, and took the honor away three times.",
+      "alternates_to": 47,
+      "commentary_header": "(6) Top Nine. Contention alternates to Exhausting (47)",
+      "commentary": "The uppermost line of the upper gua, Qian, represents Heaven. The ancient\nChinese believed Heaven to be round; thus, Qian is at times represented by a\ncircle. The Yao Text says,\n“Probably a leather belt [circle] is given with honor.\nBy the end of the morning—thrice taken away.\n” “By the end of the morning”\nderives from the lower mutual gua, Fire, which symbolizes the time of day from\nmorning till noon. This line responds to the third line,\n“Probably serving a king,\nclaim no credit.\n”\nA possible explanation of “thrice” derives from the upper mutual gua, Li.\nAccording to Fu Xi’s arrangement of the eight primary gua, Li is in the third\nposition, after Qian and Dui, thus “thrice” is used. On the other hand, the yang\nelement at this place has already approached the extreme. If one at this place\nthinks he is firm and strong and forgets the present situation, he will win the\ncontention with skill, but it cannot last long. The main theme of the gua is to\nexplore the disadvantage of contention. Most of the lines show that a dispute\nshould be carried out only if it is worthwhile. If one is fond of contention, evil\nawaits.\n7"
+    }
+  }
+}

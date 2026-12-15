@@ -1,0 +1,60 @@
+{
+  "number": 60,
+  "pinyin": "Jie",
+  "title": "Restricting",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Jie has a variety of meanings. Originally it indicated a joint, or node, of a stalk of\nbamboo. Because these nodes delimit sections of stalk, its meaning extended to\n“set the bounds.\n” Setting boundaries means to restrict, and from restricting came\nthe meanings to limit, to restrain, to economize, or to save. This connotation\nloosened the definition to encompass moral principle. To save is to restrict one’s\nexpenses, and moral principle restrains one’s behavior. All these meanings have\nthe sense of keeping or containing something within a specified area. Wilhelm\ntranslates Jie as Limitation. Blofeld translates it as Restraint. For this book, the\nterm Restricting is adopted, to keep the focus on keeping persons, things, or\nactivities within a prescribed area.\nSequence of the Gua: Things cannot disperse forever . Thus, after Dispersing,\nRestricting follows.\nThe ideograph attempts to express the original meaning of Jie, to set bounds. At\nthe top there are two sets of lance-shaped bamboo leaves. Below the leaves is the\ncharacter ji, providing the sound. Ji means immediately or instantly; it sets a\ntime restriction. The left side of ji depicts a seed of grain with a tiny sprout at the\ntop and two tiny roots at the bottom. On the right is a sickle. These two images\nsuggest a picture of cutting grain and eating it immediately. Originally the\nrighthand image represented an ancient verifying token made of bamboo. When\na piece of bamboo has been split in two, each half becomes a verifying token. If\nthe two pieces match each other, then each person who has one holds a\ntrustworthy credential. Tokens made of bamboo slips were commonly used by\nancient governments to verify the identity of an individual on a mission.\nThis gua is the inverse of the preceding one, Dispersing, a movement of\nscattering. Restricting is to set a boundary for the movement. They are opposite,\nbut complementary. The structure of the gua is Water above, Lake below.\nWater flows into a lake. Too much water pouring into a lake results in flooding\nunless there is restraint. The space of a lake is restricted by its boundary. Only a\ncertain amount of water can be held within this boundary, otherwise calamity\nwould result. This is where the name Restricting comes from. In ancient China,\nto set limits on one’s expenses and bounds for conduct was regarded as a sign of\nmoral excellence. But to be overly restrictive causes pain. Thus King Wen did\nnot encourage painful restriction.",
+  "decision": "Restricting.\nProsperous and smooth.\nNot appropriate to be steadfast\nIn bitter restriction.",
+  "commentary_decision": "Restricting.\nProsperity and smoothness.\nThe firm and the yielding are equally divided,\nAnd the firms obtain the central places.\nNot appropriate to be steadfast in bitter restriction.\nIts way leads to the end.\nPassing the danger with joy,\nCarry out restriction in the proper position.\nFrom the central and correct place,\nHis advance is without limitation.\nWhen Heaven and Earth regulate their restriction,\nThen the four seasons complete their functions.\nWhen restriction is put into regulation,\nThen resources will not be exhausted\nAnd people will not be hurt.",
+  "commentary_symbol": "Water over Lake.\nAn image of Restricting.\nIn correspondence with this,\nThe superior person creates numbers and measures for restriction\nAnd discusses a moral code for social conduct.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Nine",
+      "verse": "Not going out of the inner courtyard.\nNo fault.\nNot going out of the inner courtyard.\nOne knows when his time is smooth\nAnd when it is obstructed.",
+      "alternates_to": 29,
+      "commentary_header": "(1) Initial Nine. Restricting alternates to Darkness (29)",
+      "commentary": "The bottom line is a yang element at a yang place. One at this place is able to\nstand out among his fellows. However, during a time of restriction, he\nunderstands that it is not yet appropriate for him to do so. So he restrains himself\nand acts cautiously, not going beyond the courtyard. There is no fault. This line\nsuggests that one should exercise restraint in what one says and be aware of what\none is doing."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Nine",
+      "verse": "Not going out of the outer courtyard.\nMisfortune.\nNot going out of the outer courtyard.\nMisfortune.\nHe misses the crucial moment.",
+      "alternates_to": 3,
+      "commentary_header": "(2) Second Nine. Restricting alternates to Beginning (3)",
+      "commentary": "The second line is a yang element at a yin place, central but not correct. It is time\nto go out to do something. But he does not. He thinks that his position is not\ncorrect, and he has no correspondent in the upper gua. He restricts himself to the\nouter courtyard. But he forgets that he is in the central place. He follows the\nprinciple dogmatically and loses the chance. Thus the Commentary says that he\nmisses the crucial moment. There is misfortune."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Six",
+      "verse": "No restriction,\nThen laments and sighs.\nNo one else is at fault.\nLaments and sighs over no restriction.\nWho should be blamed?",
+      "alternates_to": 5,
+      "commentary_header": "(3) Third Six. Restricting alternates to Needing (5)",
+      "commentary": "The third line is a yin element at a yang place, neither central nor correct. It is at\nthe top of the lower gua, Lake. The water has reached its height, but one at this\nplace knows no bounds. In the end he will lament and sigh. He creates his own\nreality; there is no one else to blame. Thus, Confucius says in his commentary,\n“Who should be blamed?”"
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Six",
+      "verse": "With ease, restriction.\nProsperous and smooth.\nThe prosperity and smoothness of restriction with ease.\nHe accepts the way of the one above.",
+      "alternates_to": 58,
+      "commentary_header": "(4) Fourth Six. Restricting alternates to Joyful (58)",
+      "commentary": "The fourth line is a correct yin element at a yin place. One at this place is gentle\nand docile. He follows the one at the supreme place, the fifth line, and\nunderstands the situation of restriction. So he accepts the restriction without\nhaving to make an effort."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Nine",
+      "verse": "Sweet restriction.\nGood fortune.\nGoing forward: esteem.\nThe good fortune of sweet restriction.\nHe abides in the central place.",
+      "alternates_to": 19,
+      "commentary_header": "(5) Fifth Nine. Restricting alternates to Approaching (19)",
+      "commentary": "The fifth line is at the supreme position, a king’s place. He is the one referred to\nin the Commentary on the Decision where Confucius says,\n“Passing the danger\nwith joy, carry out restriction in the proper position. From the central and correct\nplace, his advance is without limitation.\n” He accepts the situation of restriction\npleasantly. He practices frugality and encourages people to live a thrifty life.\nGood fortune prevails. Advance will bring esteem."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Six",
+      "verse": "Bitter restriction.\nBeing steadfast: misfortune.\nRegret vanishes.\nBitter restriction.\nBeing steadfast: misfortune.\nIts way comes to an end.\nSIGNIFICANCE\nThe gua takes the image of water in a lake to illustrate that there is a need to\nregulate the excessiveness and insufficiency of water and applies the principle to\nadjusting right and wrong in human society. The nature of water is moving.\nWhen water is moving, it is fresh and clean, and when it stops, it becomes\nstagnant and stale. If the water moves without direction, it will be either wasted\nor exhausted. If it is dammed up without a plan, it will cause flood and calamity.\nThe ancient Chinese accumulated experience in dealing with the Yellow River,\nwhich flooded once a year for thousands of years. Their experience was to\ndredge the riverbed and to guide the water, based upon the principle of adjusting\nits excessiveness and insufficiency, to control the rate of its flow. From this\nexperience, they applied the principle of regulating rivers and watercourses to\nsocial affairs.\nThe lower gua is Lake. Water in the lake is rising. Beyond the third line, it\nwill overflow. The upper gua is Water. The nature of water is to flow. When the\nwater reaches the topmost line, it should stop. Otherwise flood and calamity will\nensue. The message of the gua is that if there is too much water, one needs to\ntake precautions against its flooding. If there is too little water, one should be\nconcerned about possible drought. In our daily lives, we should strike a balance\nbetween excess and insufficiency and walk in the central path.\nThe host of the gua is the solid line at the fifth place. Only a person of\nsupreme wisdom and one in an honorable place is able to adjust right and wrong\nand practice the Tao of restriction.\nDuring King Wen’s sitting in stillness he realized that after overcoming\ndispersion, people came together to work in full cooperation and with unity of\npurpose. It was time to promote restriction—to set limits to one’s expenses and\nbounds on one’s behavior. Promoting restraint would bring people and the\ngovernment success, but painful restriction should not become common practice.\nThe Duke of Zhou narrates different consequences of restriction. If either the\ngovernment or the people do not observe restraint, it would create unhappiness.\nPeaceful restriction brings success and invites good fortune. Painful restriction\nresults in misfortune.",
+      "alternates_to": 61,
+      "commentary_header": "(6) Top Six. Restricting alternates to Innermost Sincerity (61)",
+      "commentary": "The topmost line has reached the boundary of restriction. Excessive restriction\nmakes one feel pain. Overdoing and being stubborn will bring misfortune. If one\nat this place realizes the error and will repent, then regret will disappear.\n61"
+    }
+  }
+}

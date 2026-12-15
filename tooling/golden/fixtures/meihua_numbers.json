@@ -1,0 +1,196 @@
+{
+  "method": "meihua",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    8,
+    7,
+    9,
+    7,
+    8,
+    8
+  ],
+  "mutating_positions": [
+    3
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 2,
+      "yin_count": 4,
+      "yang_pct": 33,
+      "yin_pct": 67,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": {
+    "ti_trigram": "Zhen",
+    "ti_element": "Wood",
+    "ti_position": "upper",
+    "yong_trigram": "Xun",
+    "yong_element": "Wood",
+    "present_relation": {
+      "code": "BiHe",
+      "label": "Harmonie (Même Élément)",
+      "valence": "Favorable"
+    },
+    "outcome_relation": {
+      "transformed_yong_trigram": "Kan",
+      "transformed_yong_element": "Water",
+      "code": "YongShengTi",
+      "label": "Soutien Naturel (Usage nourrit Corps)",
+      "valence": "Très Favorable"
+    },
+    "seasonal_strength": {
+      "season": "Hiver",
+      "ti_element": "Wood",
+      "state": "Xiang (Soutenu)"
+    }
+  },
+  "primary": {
+    "number": 32,
+    "pinyin": "Heng",
+    "title": "Long Lasting",
+    "lower_trigram": "Xun (Wind / Bois-Vent)",
+    "upper_trigram": "Zhen (Thunder / Tonnerre)",
+    "bits": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "nuclear": {
+    "number": 43,
+    "pinyin": "Guai",
+    "title": "Eliminating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "transformed": {
+    "number": 40,
+    "pinyin": "Jie",
+    "title": "Relief",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Zhen (Thunder / Tonnerre)",
+    "bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "opposite": {
+    "number": 42,
+    "pinyin": "Yi",
+    "title": "Increasing",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Xun (Wind / Bois-Vent)",
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "inverse": {
+    "number": 31,
+    "pinyin": "Xian",
+    "title": "Mutual Influence",
+    "lower_trigram": "Gen (Mountain / Montagne)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 4
+    },
+    {
+      "position": 2,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": 5
+    },
+    {
+      "position": 3,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 6
+    },
+    {
+      "position": 4,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": 1
+    },
+    {
+      "position": 5,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": 2
+    },
+    {
+      "position": 6,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 3
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "1 trait mutant (position 3) : lire ce trait exact dans l'hexagramme primaire.",
+    "selected_texts": [
+      {
+        "source": "Hex 32 Line 3 (Third Nine)",
+        "verse": "Not long lasting, one’s virtue.\nProbably meets with disgrace.\nBeing steadfast: humiliation.\nNot long lasting, one’ s virtue.\nNo one tolerates him.",
+        "commentary": "The solid line at the third place is a yang element at a yang place, but it has gone\nbeyond the central path. Although one at this place is firm and strong and\ncorresponds to the topmost yin element, there is, unfortunately, a lack of\ncontentment with the present situation. One at this place intends to move\nforward but there are two yang lines around it, both below and above. If one in\nthis position insists on moving forward, it probably will result in disgrace. Even\nremaining steadfast and upright, there is still ground for regret. In this situation,\nit is favorable to keep still and not move forward, because no one would tolerate\nhim. In the Confucian Analects, Confucius says,\n“Long Lasting without virtue,\none will be visited with disgrace.\n” obviously, Confucius adopted the idea from\nthis yao."
+      }
+    ]
+  },
+  "meihua_meta": {
+    "basis": "numbers=[12, 45], shichen=6",
+    "month": 12,
+    "moving_pos": 3
+  }
+}

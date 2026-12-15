@@ -1,0 +1,44 @@
+{
+  "device": "mobile-pixel5",
+  "metrics": {
+    "overflowX": false,
+    "scrollWidth": 393,
+    "clientWidth": 393,
+    "viewportW": 393,
+    "hasEditorial": true,
+    "hasSegmentNav": true,
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "Kairos",
+        "w": 49,
+        "h": 28
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 73,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 73,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 73,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 73,
+        "h": 6
+      }
+    ]
+  },
+  "url": "http://127.0.0.1:3020/app"
+}

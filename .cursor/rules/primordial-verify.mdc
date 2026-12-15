@@ -1,0 +1,28 @@
+---
+description: Vérification obligatoire KAIROS (verify_kairos.py) — toujours exécuter avant de conclure
+alwaysApply: true
+---
+
+# Instructions primordiales — Vérification agent
+
+Tu dois **exécuter** le script de vérification du dépôt ; ne pas affirmer qu’une tâche est finie sans résultat **PASS**.
+
+## Commandes
+
+- Après changements UI / `apps/web` / tunnel : `pnpm verify` (depuis la racine KAIROS).
+- Avant livraison ou phrase du type « c’est bon / testé / prêt » : `pnpm verify:full`.
+
+Implémentation : [`tooling/agent/verify_kairos.py`](tooling/agent/verify_kairos.py). Code de sortie non nul = **échec** → corriger et relancer.
+
+## Interdictions si FAIL
+
+- Ne pas clore la tâche.
+- Ne pas prétendre avoir « testé comme un utilisateur » sans `verify:full` au minimum, et sans préciser les limites (pas de validation esthétique automatique).
+
+## Sanctuaire métier
+
+Ne pas altérer calculs Yi Jing / BaZi / Dexie / transitions `phase` sans demande explicite. `/app` = `MemberShell` + tunnel grille. Voir [`AGENTS.md`](AGENTS.md).
+
+## Documentation agent
+
+Lire [`AGENTS.md`](AGENTS.md) en début de session sur ce repo pour le détail complet.

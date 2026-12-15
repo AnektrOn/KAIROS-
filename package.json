@@ -1,0 +1,17 @@
+{
+  "name": "kairos",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "dev": "turbo run dev --filter=web",
+    "verify": "python3 tooling/agent/verify_kairos.py",
+    "verify:full": "python3 tooling/agent/verify_kairos.py --full"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

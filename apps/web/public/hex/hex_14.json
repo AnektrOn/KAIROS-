@@ -1,0 +1,60 @@
+{
+  "number": 14,
+  "pinyin": "Da You",
+  "title": "Great Harvest",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Great Harvest is the inverse of the preceding gua, Seeking Harmony. Seeking\nharmony brings about a great harvest. On the other hand, a great harvest lends\nwings to seeking harmony. Seeking Harmony and Great Harvest are\ncomplementary to each other and help each other advance.\nSequence of the Gua: After seeking harmony with people, things are sure to\nrespond to you. Thus, after Seeking Harmony, Great Harvest follows.\nIn Chinese, da means great, and you means possession. Da You means\npossession in great measure. Both Wilhelm and Blofeld translate Da You as\nGreat Possession. However, in ancient times you also meant harvest. According\nto the spirit of this gua, there is no sense of possession, but it does reveal the\nlight of a harvest. Confucius’s Commentary on the Decision says,\nHis virtue is firm and strong and also brilliant.\nHe corresponds with Heaven\nAnd acts in accordance with time.\nThus there is supreme progress and success.\nTo maintain virtue, it is not appropriate to take any action of possession.\nCorresponding with Heaven and acting in accordance with time suggests an act\nof harvesting.\nThere are two ideographs representing the name of this gua. The first\nideograph looks like a person standing upright with arms and legs wide open.\nThe ancient sages believed that Heaven and Earth and human beings were great.\nThus, they employed the image of a human being to represent great. The second\nideograph consists of two parts. The upper part suggests the image of a hand\nwith three fingers open as in the act of grasping something. Underneath the hand\nis the ideograph of a moon. The whole image presents a picture of a hand in the\nact of grasping a moon. It is interesting that early on, you meant “not appropriate\nto possess.\n” The ancient Chinese knew that during a lunar eclipse the moon was\ntaken away and the world fell into darkness. In this context they created the\nideograph of you, reflecting the transitory nature of possession, and taught\npeople that it was not right to appropriate other’s possessions. Later on, people\nforgot about the instruction of the inappropriateness of possession and you came\nto simply mean “possess.\n”\nThe structure of the gua is Fire above, Heaven below. It symbolizes the sun\nshining in the sky and giving light and heat to myriad beings on Earth—an\nimage of prosperity and abundance. It is the time for great harvest. As an\nextension of the preceding gua, it shows that only in the spirit of seeking\nharmony with people can we promote peace in the world, manifest prosperity in\nour country, and create abundance for our families.",
+  "decision": "Great Harvest.\nSublimely prosperous and smooth.",
+  "commentary_decision": "Great Harvest.\nThe yielding obtains the honored position,\nGreat and central.\nThe upper and the lower respond.\nSo the name of Great Harvest comes.\nHer virtue is firm and strong and also brilliant,\nCorresponding with Heaven\nAnd acting in accordance with time.\nThus there is supreme progress and success.",
+  "commentary_symbol": "Fire is above Heaven.\nAn image of Great Harvest.\nIn correspondence with this,\nThe superior person represses evil and promotes good,\nCarrying out the glorious virtue of Heaven.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Nine",
+      "verse": "No pride, no harm.\nOf course no fault.\nBeing aware of hardship:\nNo fault.\nInitial nine of Great Harvest,\nNo pride and harm.",
+      "alternates_to": 50,
+      "commentary_header": "(1) Initial Nine. Great Harvest alternates to Establishing the New (50)",
+      "commentary": "The Yao Text of this line is difficult to understand. Wilhelm translates it as “No\nrelationship with what is harmful.\n” Blofeld gives it as “Having no contact with\nevil.\n” In Chinese, the text starts with these three characters: wu jiao hai. Wu\nmeans no, jiao is to associate with, and hai is harm. Because there is no\npunctuation in ancient Chinese literature, wu jiao hai can be understood as either\nwu jiao hai (without a comma) or wu jiao, hai (with a comma). Wu jiao hai can\nbe translated as no association and harm; or no relationship with what is harmful,\nas Wilhelm says; or having no contact with evil, as Blofeld says. However, if a\ntranslator believes that a comma is meant, then wu jiao, hai might be thought to\nbe “no association, harm.\n”\nIn ancient times jiao meaning both “associate with” and “pride” carried the\nsame sound but in a different form. In written language they were\ninterchangeable. Therefore, wu jiao hai can also be translated as “no pride and\nharm.\n” Considering King Wen’s arrangement of the sequence of the gua and the\nmain theme of this gua, a more appropriate translation might be: “No pride,\ntherefore no harm.\n” Although the bottom line is solid, it is still at the bottom.\nOne in this place is firm and able, yet not overly self-willed. It does not respond\nto the yang element at the fourth place; there is no support. According to King\nWen’s opinion, the most harmful thing in a great harvest is pride. Since one at\nthis place is at a beginning stage of his career and in an isolated condition, he\nshould not become proud. This way, there will be no harm and no fault."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Nine",
+      "verse": "A big wagon for loading.\nThere is somewhere to go.\nNo fault.\nA big wagon for loading,\nStore up in the middle.\nNo failure.",
+      "alternates_to": 30,
+      "commentary_header": "(2) Second Nine. Great Harvest alternates to Brightness (30)",
+      "commentary": "The second line is a yang element in the middle of the lower gua. Owing to its\ncentral and humble position one at this place is able and strong and would not be\nopinionated. This line responds to the host, the yin element at the fifth place. He\nis entrusted with an important task by the host, like a big wagon about to be\nloaded. The lower gua is Qian, which can represent a circle. Here it symbolizes\nthe wheel of a big wagon. This yang element is at the central place, indicating\nthat there is a way to progress."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Nine",
+      "verse": "The prince is engaged\nIn presenting offerings to the Son of Heaven.\nPetty fellows cannot do this.\nThe prince is engaged in presenting offerings to the Son of Heaven.\nIf petty fellows engage, they lead to disaster .",
+      "alternates_to": 38,
+      "commentary_header": "(3) Third Nine. Great Harvest alternates to Diversity (38)",
+      "commentary": "In the I Ching, the third line can represent a prince, because it is at the top of the\nlower gua. Here the third line is a yang element at a yang place; his merit\nmatches his position. He deserves the honor of presenting offerings to the\nemperor. Petty people have no merit—they do not deserve the honor. The\nmessage of this gua is that one should honor those who have merit and should\nnot blindly put trust in petty persons."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Nine",
+      "verse": "Not inflated,\nNo fault.\nNot inflated,\nNo fault;\nHe is bright, discriminating, and clear.",
+      "alternates_to": 26,
+      "commentary_header": "(4) Fourth Nine. Great Harvest alternates to Great Accumulation (26)",
+      "commentary": "The yang element at the fourth place represents a minister of a king. This yang\nelement is at a yin place; one at this place is an able minister. The emperor is\nhumble as a result of his yin quality. In the situation of Great Harvest, the fourth\nplace can represent overabundance. He is mounting on three yang elements and\nis located next to the king. He has the opportunity to overstep the king. However,\nhe is a yang element at a yin place. He is bright, discriminating, and clear, and he\ndoes not dare to exceed his position. Thus, there is no fault."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Six",
+      "verse": "Sincere and truthful communication\nMakes dignity shine through.\nGood fortune.\nSincere and truthful communication\nKindles the will of others.\nThe good fortune of her dignity\nComes from her nature.\nIt arises easily and spontaneously.",
+      "alternates_to": 1,
+      "commentary_header": "(5) Fifth Six. Great Harvest alternates to Initiating (1)",
+      "commentary": "This line is the host of the gua. It is the only yin element and it hosts the five\nyang elements. Its quality is yielding; its place is central. It represents a brilliant\nperson who is able to take a leading position as a king. This element corresponds\nto the yang element at the second place. Their relationship is harmonious.\nTogether, they are able to kindle the will of others."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Nine",
+      "verse": "From Heaven comes blessing.\nGood fortune.\nNothing is unfavorable.\nGreat Harvest, good fortune at the top.\nBlessing descends from Heaven.\nSIGNIFICANCE\nThis gua (Fire above, Heaven below), Great Harvest, is the inverse of the\npreceding one, Seeking Harmony (Heaven above, Fire below). The\nattribute of both Fire and Heaven is ascending. When the sun ascends, it gives\nlight and heat to myriad beings. The sun shining in the sky represents an\nextremely auspicious situation. This gua is more favorable than the preceding\none because the host is in the most auspicious place.\nThe host of this gua is the yin element at the fifth place. It is the only yin\nelement, and it is located in the supreme place of the gua. It looks like an ancient\nking, generous and humble, bearing the spirit of seeking harmony with his\npeople and thus able to reap the great harvest. Here we are told the secret of\nsuccess: one in a leading role should be humble and sincere, gentle and\nmagnanimous, willing to seek harmony with people, then blessing will descend\nto him from Heaven.\nAlthough the name of this gua is Great Harvest, it does not directly expose\nthe secret of how to obtain a great harvest. Instead, it expounds the truth of not\nspilling over after becoming full. In other words, it warns one not to become\nproud after success. This gua takes the role of connecting link between the\npreceding gua and the following gua—Seeking Harmony and Humbleness,\nrespectively.\n“One loses by pride and gains by modesty” is a classic aphorism of\nChinese culture. This gua reminds people that one loses by being prideful; the\nnext says that one gains by being humble.\nThe gua tells us that after victory over the rebellious Rong clan, King Wen\nreceived a great award from the Tyrant of Shang. King Wen considered the\naward the great harvest of his political and military course. It would bring him\nsupreme progress and success. The Duke of Zhou recounted King Wen’s humble\nattitude upon receiving the award from the tyrant. The award was big enough to\nfill a wagon, but King Wen was still aware of the hardship of his revolutionary\ncourse against the tyrant’s brutality. When King Wen enjoyed food with the\ntyrant, he dared not take too much. His confidence and modesty shone through\nwith his dignity. Owing to these virtues, blessing came from Heaven. These were\nsigns of good fortune; nothing was unfavorable.",
+      "alternates_to": 34,
+      "commentary_header": "(6) Top Nine. Great Harvest alternates to Great Strength (34)",
+      "commentary": "Generally, the topmost line represents the extreme—it is an unfavorable place.\nHowever, this gua follows the principle of full, yet not spilling over. One in this\nplace still remembers to be humble. Humility is one of the highest virtues of a\nsuperior person. In this way, blessing will come from Heaven. The line calls for\ngood fortune; nothing is unfavorable.\n15"
+    }
+  }
+}

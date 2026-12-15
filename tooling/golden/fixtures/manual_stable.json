@@ -1,0 +1,149 @@
+{
+  "method": "manual",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "mutating_positions": [],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 6,
+      "yin_count": 0,
+      "yang_pct": 100,
+      "yin_pct": 0,
+      "perfect_alternation": false
+    },
+    "transformed": null
+  },
+  "ti_yong_meihua": null,
+  "primary": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "nuclear": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "transformed": null,
+  "opposite": {
+    "number": 2,
+    "pinyin": "Kun",
+    "title": "Responding",
+    "lower_trigram": "Kun (Earth / Terre)",
+    "upper_trigram": "Kun (Earth / Terre)",
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "inverse": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 2,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 3,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 4,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 5,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 6,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "0 trait mutant : lire uniquement le Jugement (Decision) et l'Image (Symbol) de l'hexagramme primaire.",
+    "selected_texts": [
+      {
+        "source": "Hex 1 Decision",
+        "text": "Initiating.\nSublime and initiative.\nProsperous and smooth.\nFavorable and beneficial.\nSteadfast and upright.\nQian, Initiating, represents the nature and function of Heaven. It is endowed with\nthe four Chinese characters yuan, heng, li, and zhen, the four attributes of\nHeaven, symbolizing the virtues of an emperor, a leader, or a superior person.\nY uan means sublime and initiative. Heng means prosperous and smooth. Li\nmeans favorable and beneficial. Zhen means steadfast and upright. Throughout\nthe I Ching you will find these four phrases attributed to certain gua, though few\nare so auspicious as to have all four. These four Chinese characters also indicate\nthe functions of the four seasons of a year: originating, developing, maturing,\nand declining, referring to spring, summer, autumn, and winter.\nThese are actually the viewpoints of the Confucian schools expressing the\nphilosophical aspect of the I Ching. Their main purpose in studying the I Ching\nis to apply the philosophical instruction to life. They expound upon the meaning\nof the Decisions on the Gua, or the fastening text, to understand the relationships\namong Heaven, Earth, and human beings. They seek to follow the natural order\nand live in harmony with Nature. The fastening text, in the original Chinese,\nindicates the text that is attached to the gua to explain the significance of the\nsymbol.\nOriginally, King Wen’s Decision on Qian—yuan, heng, li, and zhen—had a\ndifferent connotation. At the turn of the twentieth century, pieces of animal bone\nand tortoise shell with incised markings were discovered by a professor named\nWang Kuo-wei (1877–1927) at herbal medicine stores in Beijing. Professor\nWang recognized that these incised markings were inscriptions from the Shang\ndynasty. Searching for the origin of these bones and shells led him to the site of\nYin, the ancient capital of the Shang dynasty on the plains of Hunan Province.\nEventually, in 1899, a cache of oracle bones was uncovered, and, over time, one\nhundred thousand pieces of oracle bone were unearthed. These oracle bones\nwere the royal records of divination of the Shang court. According to the ancient\nideographs of these four characters, yuan denotes the origin, heng denotes the\nsacrificial offerings, li denotes the harvest of grains with a knife, and zhen\ndenotes the divination.\nFrom these pictographs we know that in ancient times, more than two\nthousand years before the time of Confucius, when people consulted divination,\nthey first honored their origins. They comprehended that in looking forward to\nthe future they had to look back as well. In divination, it was necessary to offer\nsacrifices to Heaven and Earth and to the ancestors. They cooked foods, burned\nincense, and offered flowers, allowing the divine spirits to enjoy the fragrance\nand aroma of their offerings. These acts, they believed, were beneficial to their\ndivinatory consultations. Heng and zhen, the sacrificial offering and the\ndivination, are key words in the I Ching. Heng appears forty-four times and zhen\noccurs 108 times within the sixty-four gua. From the ancient ideographs of yuan,\nheng, li, and zhen we comprehend that one needs to prepare for divination by\naligning with the spirit of Heaven and Earth and presenting sincerity and\nreverence as sacrificial offerings; then one will reap the harvest of the divination\nto obtain guidance for favorable actions and to avoid misconduct that invites\nmisfortune."
+      },
+      {
+        "source": "Hex 1 Symbol",
+        "text": "Heaven acts with vitality and persistence.\nIn correspondence with this\nThe superior person keeps himself vital without ceasing."
+      }
+    ]
+  }
+}

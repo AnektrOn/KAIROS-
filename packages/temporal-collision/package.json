@@ -1,0 +1,20 @@
+{
+  "name": "@kairos/temporal-collision",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@kairos/bazi-profile": "workspace:*",
+    "@kairos/yijing-core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "lunar-javascript": "^1.7.2"
+  }
+}

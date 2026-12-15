@@ -1,0 +1,174 @@
+{
+  "method": "manual",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    7,
+    8,
+    9,
+    6,
+    7,
+    8
+  ],
+  "mutating_positions": [
+    3,
+    4
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": true
+    },
+    "transformed": {
+      "yang_count": 3,
+      "yin_count": 3,
+      "yang_pct": 50,
+      "yin_pct": 50,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": null,
+  "primary": {
+    "number": 63,
+    "pinyin": "Ji Ji",
+    "title": "Already Fulfilled",
+    "lower_trigram": "Li (Fire / Feu)",
+    "upper_trigram": "Kan (Water / Eau)",
+    "bits": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "nuclear": {
+    "number": 64,
+    "pinyin": "Wei Ji",
+    "title": "Not Yet Fulfilled",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "transformed": {
+    "number": 17,
+    "pinyin": "Sui",
+    "title": "Following",
+    "lower_trigram": "Zhen (Thunder / Tonnerre)",
+    "upper_trigram": "Dui (Lake / Lac)",
+    "bits": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "opposite": {
+    "number": 64,
+    "pinyin": "Wei Ji",
+    "title": "Not Yet Fulfilled",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "inverse": {
+    "number": 64,
+    "pinyin": "Wei Ji",
+    "title": "Not Yet Fulfilled",
+    "lower_trigram": "Kan (Water / Eau)",
+    "upper_trigram": "Li (Fire / Feu)",
+    "bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 4
+    },
+    {
+      "position": 2,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": 5
+    },
+    {
+      "position": 3,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 6
+    },
+    {
+      "position": 4,
+      "polarity": "Yin",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 1
+    },
+    {
+      "position": 5,
+      "polarity": "Yang",
+      "mutating": false,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": 2
+    },
+    {
+      "position": 6,
+      "polarity": "Yin",
+      "mutating": false,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": 3
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "2 traits mutants (3, 4) : lire les deux traits, le trait supérieur (4) prime.",
+    "selected_texts": [
+      {
+        "source": "Hex 63 Line 4 (Fourth Six)",
+        "verse": "Caulking the leak,\nThere are rags.\nAll day long\nOn guard.\nAll day long on guard,\nThere is room for doubt.",
+        "commentary": "The theme of this gua is crossing a river. The fourth line is about to cross a river.\nIn ancient times when a boat was leaking, padded jackets with ragged cotton\nwere used to plug the leak. The commentary says,\n“All day long on his guard.\n”\nBeing watchful is the key to avoiding accidents. This line is a yin element\ncorrectly positioned at a yin place. Its attribute is being careful and attentive.\nOne at this place should heed what Confucius says in his Commentary on the\nSymbol,\n“The superior person contemplates the law of waxing and waning and\ntakes preventive measures against a possible decline.\n”"
+      },
+      {
+        "source": "Hex 63 Line 3 (Third Nine)",
+        "verse": "Emperor Gao Zong attacks the Gui Fang.\nThree years: conquered.\nPetty fellows should not be used.\nAfter three years he conquered them.\nHe was exhausted.",
+        "commentary": "This line is a yang element at a yang place. Its attribute is firm and strong.\nHistorical events were employed to describe the situation of this line. Emperor\nGao Zong (reigned 1324–1266 B.C.) was a brilliant king of the Shang dynasty.\nThe Gui Fang were the ancestors of the Huns, an ancient people from northern\nChina. Gao Zong conducted a punitive expedition against them, and after three\nyears he conquered them. The emperor bestowed rewards upon those who had\ngreat merit, but he did not employ persons with mean character no matter how\nmuch they had contributed. This line indicates that approaching success is not\neasy. One should take preventive measures against possible trouble, on one hand,\nand carefully take actions to make one’s own plans work out, on the other.\nConfucius says,\n“After three years he conquered them. He was exhausted.\n” This\nis a warning never to use force lightly."
+      }
+    ]
+  }
+}

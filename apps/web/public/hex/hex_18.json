@@ -1,0 +1,60 @@
+{
+  "number": 18,
+  "pinyin": "Gu",
+  "title": "Remedying",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Literally, Gu means worm, particularly a parasite in the intestine. Wilhelm\ntranslates Gu as Work on What Has Been Spoiled; Blofeld translates it as Decay.\nOther translations use Poison, Destruction, or Corruption. In this book Gu is\ntranslated as Remedying.\nRemedying is the inverse of the preceding gua, Following. According to the\nancient sages’ experience, one following others amiably may tend to go along\nwith evil streams and become degenerate. In that case, one should turn over a\nnew leaf and make a fresh start. Thus, the I Ching arranges Following and\nRemedying as an inverse pair because they are complementary. The pictograph\nof Gu shows three worms in a container. It indicates that in a container not used\nfor a long time worms grow and develop, symbolizing a situation of ruin and\ndecay and a need for remedying and innovating.\nSequence of the Gua: Following others with pleasure and delight, surely\nsomething will happen. Thus, Remedying comes after Following.\nThe structure of the gua is Mountain above, Wind below. Mountain\nrepresents the youngest son; it is a yang gua. Wind represents the eldest\ndaughter; it is a yin gua. The attribute of Mountain is coming to a standstill; the\nattribute of Wind is following. Mountain over Wind presents a picture that the\nyin gua is willing to follow, but the yang gua is standing still. Thus the yin gua\ncannot move forward. Moreover, the yielding lines of both gua are lying under\nsolid lines, symbolizing yin elements restrained by yang elements and unable to\ndo anything, just like the abandoned, unused containers where worms develop.\nThis situation needs a remedy.\nAlthough Gu, together with its ideograph, does not directly indicate that its\nmeaning is remedying, considering the Sequence of the Gua and King Wen’s\nDecision, it is appropriate to translate Gu as Remedying. King Wen’s Decision\nsays,\n“Sublimely prosperous and smooth. Favorable to cross great rivers.\n” If Gu\nis “decay,\n” “poison,\n” “destruction,\n” or “corruption,\n” how can the gua deserve the\nmost auspicious labels of prosperity and smoothness, and be favorable to cross\ngreat rivers? Confucius’s Commentary on the Decision says,\n“The world will be\nregulated in good order. It is favorable to cross great rivers. It is time to go\nforward and do something. . . . It indicates a new beginning follows every\nending. This is the course of Heaven.\n” obviously, Gu bears the meaning of\nturning over a new leaf and making a fresh start. On this ground, I adopt\nRemedying as the name of this gua.",
+  "decision": "Remedying.\nSublimely prosperous and smooth.\nFavorable to cross great rivers.\nBefore starting, three days.\nAfter starting, three days.",
+  "commentary_decision": "Remedying.\nThe firm is above and the yielding below.\nGentle and standing still.\nThis is Remedying.\nRemedying.\nSublimely prosperous and smooth.\nThe world will be regulated in good order.\nFavorable to cross great rivers.\nIt is time to go forward and do something.\nBefore starting, three days.\nAfter starting, three days.\nIt indicates that every ending follows a new beginning.\nThis is the course of Heaven.",
+  "commentary_symbol": "Wind blows at the foot of the mountain.\nAn image of decaying and repairing.\nIn correspondence with this,\nThe superior person mobilizes people\nAnd nurtures their virtue.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Six",
+      "verse": "Remedy for the father\nIs a son.\nThe deceased father: no fault.\nAdversity\nEnds in good fortune.\nRemedying for the father.\nHe succeeds in his father’ s will.",
+      "alternates_to": 26,
+      "commentary_header": "(1) Initial Six. Remedying alternates to Great Accumulation (26)",
+      "commentary": "The bottom line is the beginning of ruin and decay. The situation is not serious.\nThe Duke of Zhou employed the image of a son who is dealing with the remedy\nfor what happened to his father. The son is able; thus the father can be freed\nfrom blame. If the situation is perilous, the remedy should be hard work. In this\nway the end will be good. The message of this line is that in remedying an\nunfavorable situation one should not take an easy attitude and act carelessly."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Nine",
+      "verse": "Remedy for the mother.\nNot appropriate to be steadfast.\nRemedying for the mother.\nHe finds the middle way.",
+      "alternates_to": 52,
+      "commentary_header": "(2) Second Nine. Remedying alternates to Keeping Still (52)",
+      "commentary": "The yang element at the second place is central. It represents an able son,\ncorresponding to the yin element at the fifth place. Since the fifth line is a yin\nelement, a loving mother’s image is employed. As a capable son with a firm\ncharacter, but in a yielding place, he is able, in dealing with the remedy of what\nhappened to a loving mother, to be considerate and not hurtful. The lower gua is\nWind. So the Yao Text suggests,\n“Not appropriate to be steadfast.\n” He should\nhold the principle of the middle path. Anything that goes beyond the middle path\nwill hurt the loving mother. The message of this line is that in remedying\nsomething that has happened blaming the past is not helpful. One should hold\nthe principle of the Golden Mean, walking in the central path and looking\nforward to the future."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Nine",
+      "verse": "Remedy for the father.\nThere is slight regret.\nNo great fault.\nRemedying for the father.\nNo fault in the end.",
+      "alternates_to": 4,
+      "commentary_header": "(3) Third Nine. Remedying alternates to Childhood (4)",
+      "commentary": "The third line is solid. It is a yang element at a yang place and beyond the central\nplace, indicating an overly strong character. With this kind of character, in\ndealing with the remedy of what happened to the father, it would be difficult to\navoid impetuosity. There will be regret. Since the yang element is at the top of\nthe lower gua, Wind, and its place is correct, one in this place would be gentle to\nhis father. There will be a little regret but no great fault."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Six",
+      "verse": "With ease, remedy for the father.\nGoing forward,\nHumiliation appears.\nWith ease, remedy for the father .\nGoing forward, he will not succeed.",
+      "alternates_to": 50,
+      "commentary_header": "(4) Fourth Six. Remedying alternates to Establishing the New (50)",
+      "commentary": "The fourth line is a yin element at a yin place, indicating that the character of the\none in this place is weak, not able to deal with important matters. To deal with\nwhat happened to its predecessor, this character might procrastinate. It is too\ngenerous; if it continues in this way, it will not succeed and will bring regret in\nthe end. The message of this line is that in applying a remedy one should cure\nthe cause instead of dealing with the symptom."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Six",
+      "verse": "Remedy for the father\nObtains a good reputation.\nRemedying for the father\nObtaining a good reputation.\nHe succeeds and manifests virtue.",
+      "alternates_to": 57,
+      "commentary_header": "(5) Fifth Six. Remedying alternates to Proceeding Humbly (57)",
+      "commentary": "The yin element at the fifth place denotes a gentle and generous character. This\nelement is in the central place of the upper gua, a supreme place corresponding\nto the yang element at the second place, which represents the son. All these\nconditions show that he is in a favorable situation and obtains support from his\ncapable son. In ancient times, King Tai-jia of the Yin dynasty and King Cheng of\nthe Zhou dynasty, King Wu’s son, were too gentle and generous, but they\nsincerely accepted the assistance of their respective capable prime ministers,\nYin-yi and the Duke of Zhou. As a result, both of them had good reputations for\nmanaging the country well and assuring people peace and security. The message\nof this line is that in remedying a situation one should obtain the support of\ncapable and virtuous persons."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Nine",
+      "verse": "Not serving kings and lords;\nHighly elevates his own pursuit.\nBy not serving kings and lords,\nHe is concerned with his loftier spirit.\nSIGNIFICANCE\nThe gua demonstrates the proper attitude to adopt in remedying a difficult\nsituation. The ancient sages believed that no matter how difficult a situation was,\nthere was always a way to work it out. The attitude of the one who deals with the\nmatter is vitally important. Before starting, he should fully plan; after finishing,\nhe must deeply reflect. During the course of action he should neither act with\nundue haste nor continue in the same old rut and be content with temporary\nsuccess. Otherwise regret will come.\nThe name of the gua, Remedying, denotes a ruined and decayed situation\ncaused by predecessors that needs a remedy. Thus, the Yao Text of five of the six\nlines mentions a father or mother, symbolizing the predecessors. The host of the\ngua is the yielding line at the fifth place. Although the line is yielding, it is at a\nsuperior place and gets the support of the solid line at the second place. Thus it\nobtains a good reputation.\nThis gua tells us that King Wen knew that the Shang dynasty was ruined and\ndecayed. He considered that overthrowing the Shang dynasty was a remedy to\nthe ruined and decayed situation. He proclaimed that remedy would bring\nprogress and success to the people. But before starting, the remedy should be\nfully planned; after finishing, it should be fully reflected upon. King Wen\nregarded that taking over the decaying Shang dynasty was to inherit the duty of\ncaring for the people, as bestowed by Heaven. He regarded the ancestors of the\nShang dynasty as his forefathers. Thus, after King Wu overthrew the tyrant he\nimmediately presented offerings to King Tang, the originator of the Shang\ndynasty, as his ancestor. The Duke of Zhou records that the deceased ancestor\n(father) could be free of blame, and to remedy what happened to the\nsubordinates of the Shang dynasty (mother) one should not be too severe. King\nWu obtained a good reputation. He did not follow in the footsteps of the kings\nand lords by dividing the treasures and the spoils of war, but set a higher goal to\nestablish a magnanimous empire.",
+      "alternates_to": 46,
+      "commentary_header": "(6) Top Nine. Remedying alternates to Growing Upward (46)",
+      "commentary": "The uppermost line usually represents a detached hermit of great wisdom. It\nillustrates a profound piece of ancient Chinese wisdom, that is, that one retires\nafter achieving great success. Not everyone is able to do it. During the long\ncourse of Chinese history, only a few sages have been capable of carrying it out.\nThus Confucius says,\n“By not serving kings and lords, he is concerned with his\nloftier spirit.\n” This quotation was widely used by Taoist recluses.\n19"
+    }
+  }
+}

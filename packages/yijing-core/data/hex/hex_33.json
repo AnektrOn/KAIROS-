@@ -1,0 +1,60 @@
+{
+  "number": 33,
+  "pinyin": "Dun",
+  "title": "Retreat",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Dun is to hide, to withdraw, to retreat. Wilhelm translates Dun as Retreat and\nBlofeld as Yielding, Withdrawal. In this book, the term Retreat is used. The\nideograph of Dun consists of two parts. On the left is an ideograph from the\nremote past. Three curved strokes represent three footprints moving forward.\nUnderneath the three strokes is a tiny ideograph, zhi, meaning “stop.\n” These two\nideographs create a picture of going forward and stopping abruptly. The\nideograph on the right is complicated, consisting of three pictures: a little pig, a\npiece of meat, and a hand. A piece of pork is offered as a sacrifice at a memorial\nceremony. The little pig is cut into two portions—shown at the top and the\nbottom of the ideograph. In the middle, there is a piece of meat at the left and a\nhand at the right. Taken together, this is a picture of someone performing a\nsacrificial ceremony during a retreat.\nSequence of the Gua: Things cannot abide long in the same place. Thus, after\nLong Lasting, withdrawal and retreat follow.\nThe structure of the gua is Heaven above, Mountain below. The attribute\nof Heaven is creative power. In this gua it represents a sage who lives in\naccordance with the will of Heaven. The attribute of Mountain is keeping still.\nThe structure shows that a sage confronts stillness and retreats.\nThere are four solid lines and two yielding lines in this gua. The two yielding\nlines stand at the bottom. They are moving forward. This is a situation where\ninferior persons were multiplying and increasing in power. It is time for the wise\nto retreat. Retreat is not flight. To flee, to escape danger in any circumstance, is\ncowardly. But retreating can also be aimed at preserving one’s strength, waiting\nfor the right time for future advance. A wise person uses strength properly. When\nthe time is not right, retreat. King Wen’s Decision says that for the little it is\nfavorable to be steadfast and upright. The word little denotes inferior people. In\nthe time favoring the inferior, it is better for the wise to retreat, keeping steadfast\nand upright for future advancement.\nThis gua, Dun, is one of the twelve tidal gua. It represents the sixth month of\nthe Chinese lunar calendar.",
+  "decision": "Retreat.\nProsperous and smooth.\nThe little: favorable to be steadfast and upright.",
+  "commentary_decision": "Retreat, prosperous and smooth.\nProsperity and smoothness lies in retreat.\nThe firm is at the right place\nAnd properly corresponds.\nIt accords with the time.\nThe little:\nFavorable to be steadfast and upright.\nIt is advancing and growing.\nGreat indeed is the significance of retreat\nAt the proper time.",
+  "commentary_symbol": "Mountain under Heaven,\nAn image of Retreat.\nIn correspondence with this,\nThe superior person keeps inferior persons at a distance,\nWith dignity but without ill will.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Six",
+      "verse": "Retreat at the tail.\nAdversity.\nDo not use anything.\nThere is somewhere to go.\nAdversity of retreating at the tail.\nIf no action be made,\nWhat misfortune could there be?",
+      "alternates_to": 13,
+      "commentary_header": "(1) Initial Six. Retreat alternates to Seeking Harmony (13)",
+      "commentary": "The Yao Text says,\n“Retreat at the tail.\n” The tail is the rear part of an animal. It\nrepresents the last one to take action to retreat. When the dark force begins to\nclose in, it is difficult to distinguish. If one cannot take action to prevent its\ngrowing, there lies the potential of adversity. According to the experience of the\nancient sages,\n“If no action be made, what misfortune could there be?” The\nlower gua is Mountain, whose attribute is keeping still. Keeping still is one\naspect of Retreat."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Six",
+      "verse": "Holding fast\nWith hide of yellow ox.\nNo one is able to loosen.\nHolding fast with hide of yellow ox.\nIt denotes a firm will.",
+      "alternates_to": 44,
+      "commentary_header": "(2) Second Six. Retreat alternates to Encountering (44)",
+      "commentary": "The second line, in the middle of the lower gua, represents one who is following\nthe principle of the Golden Mean, that is, walking in the central path. During the\ntime favorable for one to retreat, he hides his capacities and bides his time. His\nretreat is constructive. The Duke of Zhou employed an analogy to describe his\nsteadfastness: “Holding fast with hide of yellow ox. No one is able to loosen.\n”\nThat no one can loosen it means that nobody is able to interrupt him. Yellow is\nthe color of Earth, and its attribute is being central and obedient. One at this\nplace should bow to the time and situation and walk in the middle path. A\nconstructive retreat is made for future advance."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Nine",
+      "verse": "Attached, retreats.\nThere is illness.\nAdversity.\nFeed manservants and handmaidens:\nGood fortune.\nAttached, retreats: adversity.\nHe is distressed and exhausted.\nFeed manservants and handmaidens: good fortune.\nHe cannot do big things.",
+      "alternates_to": 12,
+      "commentary_header": "(3) Third Nine. Retreat alternates to Hindrance (12)",
+      "commentary": "The third line is a yang element at a yang place. It is firm and correct but\nencumbered with the two yin elements underneath it. One at this place has\nalready retreated from the dark forces but still attaches to the darkness. If he\ncannot completely keep the darkness at a distance, there is distress, such as\nillness. The text advises that it is better to stay at home and care for little things.\nIn ancient times, there were many servants at a feudal noble’s house.\n“Feed\nmanservants and handmaidens” means staying at home."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Nine",
+      "verse": "Being fond of retreat:\nSuperior person—good fortune;\nLittle fellow—nay!\nSuperior person, being fond of retreat.\nLittle fellow cannot do that.",
+      "alternates_to": 53,
+      "commentary_header": "(4) Fourth Nine. Retreat alternates to Developing Gradually (53)",
+      "commentary": "The solid line at the fourth place is at the bottom of the upper gua, Heaven. It\npossesses a strong and firm character and responds to the yin element at the\nbottom of the lower gua, which represents the dark force. At the time of retreat,\nit is favorable for one to cut the bond with the dark forces abruptly. The Yao Text\nsays that the superior person can succeed by retreating, but not the little fellow.\nSevering oneself from the dark forces is not an easy task. Only a sage can\npreserve his purity by retreating; a little fellow cannot."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Nine",
+      "verse": "Appropriate retreat.\nBeing steadfast and upright:\nGood fortune.\nAppropriate retreat.\nBeing steadfast and upright: good fortune.\nHe rectifies his will.",
+      "alternates_to": 56,
+      "commentary_header": "(5) Fifth Nine. Retreat alternates to Traveling (56)",
+      "commentary": "The fifth line is a yang element at a yang place, central and correct. It\ncorresponds to the yin element at the second place. The yin element at the\nsecond place is also central and correct—it would not constitute a hindrance for\none at the fifth place to retreat. Retreat without attachment to the darkness is an\nadmirable retreat. There is good fortune. In comparison with the one at the\ntopmost position, here one is still not able to totally abandon the affairs of human\nsociety. Therefore, remaining steadfast and upright is still necessary."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Nine",
+      "verse": "Elegant retreat.\nNothing is unfavorable.\nElegant retreat.\nNothing is unfavorable,\nNo doubt at all.\nSIGNIFICANCE\nThis gua employs the image of a high mountain and faraway Heaven to expound\nthe constructive meaning of retreat. When the dark forces spread and the\nbrightness is too high to reach, one should retreat rather than compromise with\nthe darkness. Thus, Retreat has a positive meaning. Because Retreat is\nconstructive, most of the lines are auspicious, except the bottom line and the\nthird line. One is too late to retreat, and the other has already retreated but still\nattaches to the darkness. The topmost line represents the highest level of retreat.\nThree lines in this gua are qualified to be the host—the two yielding lines at\nthe bottom and the solid line at the fifth place. Confucius’s Commentary on the\nDecision says,\n“The firm is at the right place and properly corresponds. It\naccords with the time.\n” This is said with reference to the solid line at the fifth\nplace. However, the name of the gua is Retreat. The cause of the retreat is the\ntwo yielding lines at the bottom. They are proceeding forward and thus forcing\nthe solid lines to retreat. One of the yielding lines is thus the most appropriate\nhost of Retreat. The yielding line at the second place is central and correct and\nmakes the best host. The two yielding lines of this gua represent the dark forces\nmultiplying and increasing in strength. The four solid lines symbolize the bright\nforces. They are retreating, but their retreat is constructive. Since the time is not\nfavorable for the light, their retreat comes at the right moment and with the\nproper attitude. Their goal is to preserve their strength for future advancement\nand success.\nDuring the period of establishing feudal lords and stabilizing people’s lives,\nconditions were not always smooth. King Wen shouldered heavy responsibilities.\nWhen inferior persons around the Tyrant of Shang were multiplying and gaining\npower, King Wen retreated. To retreat was a strategy of concession in order to\ndetermine the hostile intentions of such inferior persons. The Duke of Zhou\nmentions different ways to retreat. He indicates that during the time favorable for\nretreat, one hides his capacities and bides his time. Retreat is constructive—to\npreserve one’s strength, waiting for the right time for future advance.",
+      "alternates_to": 31,
+      "commentary_header": "(6) Top Nine. Retreat alternates to Mutual Influence (31)",
+      "commentary": "The topmost line represents the end of a situation. There is no more space to\nadvance and progress. It is beyond the position of a king; it represents a sage.\nHere one is free from bonds. He embraces the spirit of nonattachment, which is\nfavorable in every respect. Even where there is advance, there is still no bond.\n34"
+    }
+  }
+}

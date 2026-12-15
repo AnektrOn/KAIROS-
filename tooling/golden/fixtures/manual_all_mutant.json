@@ -1,0 +1,173 @@
+{
+  "method": "manual",
+  "question": "",
+  "line_notes": {},
+  "lines_bottom_to_top": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "mutating_positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "yin_yang_balance": {
+    "primary": {
+      "yang_count": 6,
+      "yin_count": 0,
+      "yang_pct": 100,
+      "yin_pct": 0,
+      "perfect_alternation": false
+    },
+    "transformed": {
+      "yang_count": 0,
+      "yin_count": 6,
+      "yang_pct": 0,
+      "yin_pct": 100,
+      "perfect_alternation": false
+    }
+  },
+  "ti_yong_meihua": null,
+  "primary": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "nuclear": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "transformed": {
+    "number": 2,
+    "pinyin": "Kun",
+    "title": "Responding",
+    "lower_trigram": "Kun (Earth / Terre)",
+    "upper_trigram": "Kun (Earth / Terre)",
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "opposite": {
+    "number": 2,
+    "pinyin": "Kun",
+    "title": "Responding",
+    "lower_trigram": "Kun (Earth / Terre)",
+    "upper_trigram": "Kun (Earth / Terre)",
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "inverse": {
+    "number": 1,
+    "pinyin": "Qian",
+    "title": "Initiating",
+    "lower_trigram": "Qian (Heaven / Ciel)",
+    "upper_trigram": "Qian (Heaven / Ciel)",
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "line_algebra": [
+    {
+      "position": 1,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 2,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": false,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 3,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 4,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    },
+    {
+      "position": 5,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": true,
+      "central": true,
+      "resonant_with": null
+    },
+    {
+      "position": 6,
+      "polarity": "Yang",
+      "mutating": true,
+      "correct_position": false,
+      "central": false,
+      "resonant_with": null
+    }
+  ],
+  "zhu_xi_focus": {
+    "rule": "6 traits mutants sur Hexagramme 1 : lire le 7e texte (All Nines / All Sixes).",
+    "selected_texts": [
+      {
+        "source": "Hex 1 Line 7 (All Nine)",
+        "verse": "There appears a group of dragons without a chief.\nGood fortune.\nFollowing the virtue of Heaven,\nOne should not appear as a chief.\nSIGNIFICANCE\nThis accomplished gua is one of the eight that is constructed by doubling one of\nthe primary gua. Here the accomplished gua is Qian , Initiating; the primary\ngua is Heaven . Qian expounds the nature of Nature, the principle of Creation.\nQian, the Initiating, is the most sublime, the most firm, the most central, and the\nmost upright. It possesses the attributes of initiation, prosperity, harmony, and\nsteadfastness. It moves forward endlessly and inexhaustibly. It is an ideal model\nof human conduct. For this reason, Confucius did not tire of explaining it in\nminute detail. According to him, Qian and Kun are the gate of I, which means\nthat if one intends to understand the I Ching one should first understand Qian\nand Kun; then the gate of I opens for understanding the rest of the gua.\nKing Wen’s Decision gives yuan, heng, li, and zhen—the four attributes of\nHeaven. Translated into English, they also encompass the meanings of sprouting,\ngrowing, blooming, and bearing fruit. Each of these four attributes gives way to\none another according to the change of the seasons, cycling around and starting\nagain. The ancient Chinese believed that humans should follow the way of\nHeaven, understanding the nature of change and adjusting to the situation,\nknowing when to advance and when to retreat. When it is not favorable to\nadvance, it is time to gather one’s strength, hold one’s faith, and stand steadfast\nwaiting for the right time and proper situation. When the time is right to\nprogress, one still should guard against arrogance and rashness, making no move\nwithout careful thought and always keeping in mind that things that go beyond\ntheir extremes will alternate to their opposites.\nThe significance of the gua is to explore the healthiest movement of Heaven.\nIn ancient times, the Chinese believed that the Tao of Heaven was also the Tao\nof Humanity, especially for an emperor, who was regarded as the Son of Heaven\nand whose duty was to lead and educate his people to practice the Tao of\nHeaven. King Wen’s father, Ji Li, was a nobleman of the Shang dynasty. He was\ngranted the title of the West Lord and ruled the territory on the west side of the\nShang empire. Ji Li manifested the Tao of Heaven; people from all around were\ndrawn to him. The emperor of Shang felt threatened and killed Ji Li. King Wen\ncarried on his father’s magnanimous administration with great humility and\ncircumspection for fifty years. He still could not escape the Tyrant of Shang’s\nsuspicion and jealousy, and eventually he was imprisoned. During his seven\nyears of imprisonment King Wen worked with the I and pondered his future\nduties. He realized that every undertaking or revolutionary cause needed to pass\nthrough the four stages of yuan, heng, li, and zhen, or sprouting, growing,\nblooming, and bearing fruit. He visualized that his sublime initiation (yuan)\nwould be prosperous and smooth (heng), favorable to the people and successful\n(li), and should be kept steadfast and upright (zhen). At that time he had already\nworked out an overall plan of how to rescue the people from the Tyrant of\nShang’s brutality. He was deeply attached to the Tao of Heaven and the law of\nnatural development. He rearranged the sixty-four gua and put Qian at the very\nbeginning to serve as the general guideline of the Upper Canon and as the\npolestar of his revolutionary course.\nHeaven’s movement is constant, persistent, and stable; it follows its orbit\nwithout deviation, still maintaining its equilibrium. (According to ancient\nChinese cosmology, earth was the center of the universe.)\nConfucius said that “with vitality and endurance Heaven acts without\nceasing! Heaven’s motion is the healthiest.\n” Greatly influenced by the\nsignificance of this gua, Confucius explored its truth in his Doctrine of the\nGolden Mean. The nature of Heaven is to follow the central path with no excess\nand no insufficiency. Applied to human lives, all our actions should follow the\nway of Heaven, maintaining an equilibrium. In other words, every action should\nbe in accord with the proper time and circumstances. When the time and\nsituation are not suitable for one to move, one should have patience. On the other\nhand, when the time and circumstances are favorable for one to advance, one\nshould not lose the opportunity. This is what the ancient sage meant: following\nthe way of Nature. It is as simple as putting on more clothing when the weather\ngets cold. When your stomach feels empty, take something to eat. Likewise, the\nancient sage encourages the diviner to follow the way of a superior person,\nalways vitalizing and advancing oneself. In this way, one will obtain the four\nattributes of Heaven: initiation, prosperity, favorableness, and steadfastness.\nFollowing the steps of his father, the Duke of Zhou used the image of six\ndragons to expound upon the six stages of change represented by the six yao.\nThe dragon was the most revered animal in ancient China. It was believed that\nthe dragon was able to swim in the ocean, walk on the ground, and fly in the sky.\nIts constantly changing actions were unpredictable, like changes in the weather.\nThe host of this gua is the solid line at the fifth place. Qian represents the Tao\nof Heaven; thus, the fifth place is the symbolic seat of Heaven. Qian also\nillustrates the Tao of an emperor, and in that regard the fifth place is also the\nsymbolic seat for an emperor. This place possesses the four virtues of the yang\naspect—firm, strong, central, and correct— and is thus the most suitable place\nfor the host of this gua. Confucius’s Commentary on the Decision says,\n“As\nmounting on six dragons soaring in the sky. . . . The Initiating is high above all\nbeings.\n” This is the Tao of the Initiating, the perfect time and position. Beyond\nthis position, things begin to alternate to their opposites. In this yao, a yang\nelement is at a yang place, indicating a perfect situation for a ruler or a leader.\nOne in this position requires the qualities of a superior person: firm, strong,\nmagnanimous, and energetic.\nQian is one of the twelve tidal gua, representing the fourth month of the\nChinese lunar calendar. In the solar calendar, this month is May.",
+        "commentary": "All nines indicates that all yang lines alternate to yin lines. Among the sixty-four\ngua, only this one and Responding have an extra Yao Text applied to the\nsituation when all six lines move. When all six lines change, one should read the\nDecision on the approached gua. The ancient Chinese believed that, although\ndragons were the strongest and most powerful creatures, they never fought for\nleadership. Only the most magnanimous and humble, the one who is able to\nmanifest the will of Heaven and represent Heaven, would be selected by Heaven.\nThus Confucius says in his commentary,\n“Following the virtue of Heaven, one\nshould not appear as a chief.\n” An emperor or a leader is an initiator, but at the\nsame time he is responsive. He is responsive to the will of Heaven. Thus, the\nnext gua, Responding, expounds the Tao of the Subordinate. In this way,\nInitiating and Responding, the yang and the yin, merge into one. This yao\nindicates that the subordinates of the Shang dynasty did not regard the tyrant as\ntheir leader. It was time for a true leader to be ordained by Heaven. Thus good\nfortune follows.\nWEN YEN\n(Confucius’s Commentary on the Words of the Text)\nThe Wen Y en makes up the seventh of the Ten Wings. It comments exclusively\non the Decision and the Yao Text of the first and second gua; however, most of\nthe comments are on the first gua. Confucius believed that Qian and Kun were\nthe gateway of the I Ching, the rest of the gua being developed from them. He\nnever tired of explaining them in detail. In this commentary Confucius went\nfurther, particularly emphasizing the moral content of the text of the I Ching.\nThe authorship is traditionally credited to Confucius, but later studies indicate\nthat it may have been written by scholars of various Confucian schools at\ndifferent times.\nThis piece represents the ideological system of Confucianism and has\nprofound influence in Chinese culture. It is worth mentioning that before the Jin\ndynasty (265–420) this commentary was only a part of the Ten Wings; it was not\na part of the I Ching. Wang Pi, one of the most eminent I Ching scholars of the\nJin dynasty, first published it, along with Qian and Kun, as an integral part of the\nI Ching. Almost all later editions of the I Ching followed his initiative.\nThe commentary is divided into six sections. The first section analyzes yuan,\nheng, li, and zhen, the four qualities and characteristics of Heaven, which is the\nChinese concept of God. It indicates that the superior person should comprehend\nand exemplify the utmost goodness of humanity represented by these four\nvirtues of Heaven: in so doing he is qualified to be a leader.\nIn the second, third, and fourth sections, Confucius gives detailed\nexplanations of the texts of the six yao. The second section stresses how to\nadvance virtue and improve one’s social conduct. In the third section, emphasis\nis laid on the importance of doing the right thing, in the right position, at the\nright time. The central theme of the fourth section shifts to the principle of\nHeaven. In Chinese, it is called Tian Tao, the Tao of Heaven. The theme of the\nfifth section is still Tian Tao. Confucius, with his whole heart and mind, praises\nthe magnificence of the principle and the qualities of Heaven, that is, yuan, heng,\nli, and zhen. Two lines in this section are considered key to studying the I Ching:\nAlternations of the six yao unfold the truth;\nTransformations of the opposites bring forth the feeling.\nIn the final section, Confucius summarizes his conclusions, based on the text\nof the six yao, on how to lead an ethical life.\n1\nYuan, the sublime and initiative,\nIs the first and chief quality of goodness.\nHeng, the prosperous and smooth,\nIs the accumulation of excellence.\nLi, the favorable and beneficial,\nIs the harmony of all that is just.\nZhen, the steadfast and upright,\nIs the core of action.\nBecause the superior person embodies all that is human,\nHe is able to be the head of men.\nBecause he presents the assemblage of excellences,\nHe is able to unite people through courtesy.\nBecause he is favorable and beneficial to all beings,\nHe is able to bring them into harmony with justice.\nBecause he is steadfast and upright,\nHe is able to carry out all kinds of achievements.\nThe superior person applies these four virtues in actions,\nTherefore, it is said: Qian is yuan, heng, li, and zhen.\n2\nInitial Nine says:\n“Dragon lying low.\nDo not use.\n”\nWhat does it mean?\nThe Master says:\nThe dragon holds virtue but conceals his light.\nHe makes no change with the influence of the world.\nHe acts on nothing to secure his fame.\nWithdrawing from the world, he bears no regret.\nExperiencing disapproval, he embraces no sadness.\nActs with joy if he is able to carry his principles into action.\nCasts off sorrow if his time has not come.\nTruly, no one can tear him from his roots.\nThis is the lying low dragon.\nSecond Nine says:\n“Dragon arising in the field.\nFavorable to see a great person.\n”\nWhat does it mean?\nThe Master says:\nThe dragon shows his virtue,\nHe is properly in the central place.\nTruthful in his ordinary words,\nAnd cautious in his usual conduct.\nGuarding against degeneracy\nAnd maintaining in his sincerity.\nHe dedicates himself to the world but without the least boasting,\nAnd his virtue is extensively displayed, having great influence.\nThus the I says,\n“Dragon arising in the field.\nFavorable to see a great person.\n”\nThis refers to the qualities of a superior person.\nThird Nine says:\n“The superior person—\nAll day long, initiating, initiating.\nAt night, keeping alert.\nAdversity, no fault.\n”\nWhat does it mean?\nThe Master says:\nThe sage advances in virtue\nAnd improves his deeds.\nWith true heart and good faith\nHe advances in virtue.\nWith attention to his words and stable sincerity\nHe improves in deeds.\nKnowing the utmost point to be reached and reaching it,\nHe is able to grasp opportunity.\nKnowing the end to be rested in, and resting in it,\nHe is able to comprehend appropriateness.\nFor this reason, he is able to not be proud in a superior position\nAnd not distressed in a lowly one.\nThus, being active and creative as circumstances demand, and watchful,\nIn this way, even in a situation of adversity,\nHe will not make any mistake.\nFourth Nine says:\n“Probably leaping from an abyss.\nNo fault.\n”\nWhat does it mean?\nThe Master says:\nAscending or descending,\nThere is no constant rule\nBut not to commit evil.\nAdvancing or retreating,\nThere is no permanent measure\nBut not to desert others.\nThe superior person advances his virtue and improves his deeds\nIn order to seize the opportune time.\nThus, no fault can be made.\nFifth Nine says:\n“Dragon flying in the sky.\nFavorable to see a great person.\n”\nWhat does it mean?\nThe Master says:\nNotes of the same key respond to one another;\nOdors of the same nature merge together.\nWater flows toward what is wet,\nFire rises toward what is dry.\nClouds follow dragons;\nWinds follow tigers.\nWhatever the superior person does, it can be perceived by all beings.\nThose who draw their origin from Heaven move toward what is above;\nThose who draw their origin from Earth cleave to what is below.\nAll beings follow their own kind.\nTop Nine says:\n“Dragon becoming haughty.\nThere is regret.\n”\nWhat does it mean?\nThe Master says:\nBeing noble, yet no corresponding position;\nDwelling high, yet no following of people.\nA talented and virtuous person in the position below gives no support,\nShould he move in such a situation, there will be no excuse for regret.\n3\nDragon lying low, do not use.\nPosition is low.\nDragon arising in the field.\nA time for action is arriving.\nThe superior person, all day long initiating, initiating.\nProceeding according to plan.\nProbably leaping from an abyss.\nMaking a trial of his strength.\nDragon flying in the sky.\nIn a superior position leading and administering.\nDragon becoming haughty. There is regret.\nExtremity brings calamity.\nWhen all firms change to yielding,\nGreat order is achieved across the land.\n4\nDragon lying low, do not use.\nHis energy is lying deeply low.\nDragon arising in the field.\nAll under Heaven is illuminated.\nThe superior person, all day long initiating, initiating.\nHe is acting, proceeding in harmony with good timing.\nProbably leaping from an abyss.\nThe Tao of Qian is transforming.\nDragon flying in the sky.\nHeavenly virtue is being bestowed on this position.\nDragon becoming haughty, there is regret.\nCompletion and ending correspond with timing.\nWhen all firms change to yielding,\nThe model of Heaven is perceived.\n5\nWhat is Qian yuan?\nIt refers to Qian’ s initiation and heng.\nAnd heng means that whatever he does and wherever he goes\nHe will find that things are prosperous and smooth.\nWhat is li zhen?\nIt refers to Qian’ s nature and feeling.\nQian creates the world.\nWith his magnificent grace\nHe benefits all under Heaven,\nBut never mentions his effects.\nHow great he is!\nHow great is Qian?\nFirm and strong, central and correct.\nHe is the purest and the most unadulterated.\nAlternations of the six yao unfold the truth;\nTransformations of the opposites bring forth the feeling.\nHarnessing the six dragons on time,\nDrive upon the principle of Heaven.\nClouds flowing and rain falling,\nAll under Heaven enjoy equality in peace.\n6\nThe superior person acts for the completion of virtue;\nHis virtuous action may be seen in his daily course.\nWhat is lying low?\nIt is withdrawing and not appearing,\nProceeding yet not completing.\nThis is not the time for the superior person to be active.\nThe superior person learns to accumulate knowledge.\nHe questions, to distinguish true from false.\nMagnanimous in life,\nBenevolent in action.\nThe I says,\n“Dragon arising in the field.\nFavorable to see a great person.\n”\nIt refers to the virtuous quality of a ruler.\nThird Nine says:\nFirmness is doubled and not central.\nAbove, it is not in the position referring to Heaven.\nBelow, it is not in the place relating to the ground.\nTherefore, initiating and initiating as time demands\nAnd still thoroughly keeping alert.\nThen, despite the adversity, no fault.\nFourth Nine says:\nFirmness is doubled and not central.\nIt is not in the position referring to Heaven above,\nNor at the place relating to the ground below,\nNor at the post associated with humans in the middle.\nThen it is in perplexity.\nAnd being so, it hesitates to make a decision.\nNo fault can be made.\nThe superior person is in harmony:\nIn virtue, with Heaven and Earth;\nIn brightness, with the sun and moon;\nIn orderly procedure, with the four seasons;\nIn good fortune and bad fortune, with the gods and spirits.\nHe may precede Heaven, but not oppose the principles of Heaven.\nHe may follow Heaven by aligning with the timing of Heaven.\nIf Heaven will not act in opposition to him,\nHow much less will men?\nAnd how much less will gods and spirits?\nThe word haughty indicates\nKnowing to advance but not to retreat,\nKnowing to maintain existence but not to let perish,\nAnd knowing to gain but not to lose.\nIt is only the holy person who knows\nWhen to advance and when to retreat,\nAnd how to maintain existence and how to let perish,\nAnd does not lose appropriateness.\nThe holy person alone can do this!\n2"
+      }
+    ]
+  }
+}

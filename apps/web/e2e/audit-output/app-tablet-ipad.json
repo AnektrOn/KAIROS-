@@ -1,0 +1,44 @@
+{
+  "device": "tablet-ipad",
+  "metrics": {
+    "overflowX": false,
+    "scrollWidth": 810,
+    "clientWidth": 810,
+    "viewportW": 810,
+    "hasEditorial": true,
+    "hasSegmentNav": true,
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "Kairos",
+        "w": 49,
+        "h": 28
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 95,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 95,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 95,
+        "h": 6
+      },
+      {
+        "tag": "button",
+        "text": "",
+        "w": 95,
+        "h": 6
+      }
+    ]
+  },
+  "url": "http://127.0.0.1:3020/app"
+}

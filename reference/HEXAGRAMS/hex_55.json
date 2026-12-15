@@ -1,0 +1,60 @@
+{
+  "number": 55,
+  "pinyin": "Feng",
+  "title": "Abundance",
+  "source": "The Complete I Ching — Alfred Huang",
+  "name_and_structure": "Feng means full, plentiful, abundant.\nSequence of the Gua: Those who find a home surely will reap abundance. Thus,\nafter Marrying Maiden, Abundance follows.\nWilhelm translates Feng as Abundance (Fullness), as does Blofeld. I also use the\nname Abundance. The ideograph of Feng takes the image of beans flourishing to\nexpress abundance. The ideograph consists of two parts. The lower part is a\ncooking vessel. The upper part shows the stems and leaves of beans. The overall\npicture is one of flourishing and abundance.\nThe structure of the gua is Thunder above, Fire below. The attribute of\nThunder is taking action. Fire represents flame and electricity. When a\nthunderstorm and lightning come together, the energy is tremendously abundant.\nIt denotes a time of outstanding greatness and abundance, like the sun blazing at\nnoon. Unfortunately, this tremendous abundance cannot last very long. There is\nno room for the excessive abundance to grow, to expand. Such a time of\nabundance should be treasured and well used.",
+  "decision": "Abundance.\nProsperous and smooth.\nThe king reaches this point.\nBe like the sun at noon.",
+  "commentary_decision": "Abundance.\nIt denotes greatness.\nBrilliance with motion,\nHence abundance.\nThe king reaches this point.\nHe values abundance and greatness.\nDo not worry.\nBe like the sun at noon.\nOne should radiate his light on Earth.\nWhen the sun reaches its height,\nDeclining begins.\nWhen the moon attains its fullest,\nWaning starts.\nThe waxing and waning of Heaven and Earth\nAccord with the course of time.\nHow much more true is this of humans?\nHow much more true is this of spirits and gods?",
+  "commentary_symbol": "Thunder and lightning come together.\nAn image of Abundance.\nIn correspondence with this,\nThe superior person decides lawsuits with clarity\nAnd carries out punishment with exactness.",
+  "yao_texts": {
+    "1": {
+      "position": 1,
+      "label": "Initial Nine",
+      "verse": "Meets his corresponding lord.\nAlthough alike, no fault.\nGoing forward,\nThere is esteem.\nAlthough alike, no fault.\nExceeding alikeness, there is calamity.",
+      "alternates_to": 62,
+      "commentary_header": "(1) Initial Nine. Abundance alternates to Little Exceeding (62)",
+      "commentary": "The bottom line is a yang element at a yang place—positive and productive. It\ncorresponds to the yang element at the fourth place, who is its lord."
+    },
+    "2": {
+      "position": 2,
+      "label": "Second Six",
+      "verse": "Abundant, his screen.\nThe sun is at noon;\nPolestar can be seen.\nGoing forward brings a suspicious illness.\nThere is sincerity and truthfulness to inspire\nGood fortune.\nThere is sincerity and truthfulness to inspire.\nTruthfulness and sincerity sprout from his will.",
+      "alternates_to": 34,
+      "commentary_header": "(2) Second Six. Abundance alternates to Great Strength (34)",
+      "commentary": "The second line is in the middle of the lower gua, Li, or Fire, representing the\nsun. It does not respond to the yin element at the fifth place, which represents a\nscreen. The Yao Text says,\n“Abundant, his screen. The sun is at noon; polestar\ncan be seen.\n” This indicates that one’s abundance is covered by a screen as in a\nsolar eclipse: the polestar can be seen although the sun is at noon. This is a bad\nsituation. One’s intelligence is overshadowed by another’s ignorance. The one at\nthe fifth place is not as bright as the one at the second place. Following him, the\nlatter will be suspected and envied. Since the second line is a broken line, there\nis an opening in the middle, symbolizing an open heart and humility. When the\nline alternates to a solid line, it symbolizes truthfulness. Thus the Yao Text\nrecommends truthfulness and sincerity."
+    },
+    "3": {
+      "position": 3,
+      "label": "Third Nine",
+      "verse": "Abundant, his curtain.\nThe sun is at noon;\nTiny stars can be seen.\nBreaks his right arm; no fault.\nAbundance, his curtain.\nOne should not attempt to do great things.\nBreaks his right arm.\nIn the end, he would not be employed.",
+      "alternates_to": 51,
+      "commentary_header": "(3) Third Nine. Abundance alternates to Taking Action (51)",
+      "commentary": "The third line is a yang element at a yang place, extremely bright. He is at the\ntop of the lower gua, denoting that brightness has reached its climax, like the sun\nat noon. He responds to the topmost yin element, his curtain. This yin covers the\nbrightness of the third line more than that of the second line. For the second line,\nthe brightness is eclipsed; here it is covered by a curtain. The situation of this\nline is darker than that of the second line; even tiny stars can be seen at noon.\nThe broken right arm is a metaphor for losing a capable assistant. However, the\nplace of this line is correct, so there is no fault."
+    },
+    "4": {
+      "position": 4,
+      "label": "Fourth Nine",
+      "verse": "Abundant, his screen.\nThe sun is at noon;\nPolestar can be seen.\nMeets his lord of like nature.\nGood fortune.\nAbundance, his screen.\nThe place is not appropriate.\nThe sun is at noon; polestar can be seen.\nThere is dimness and no light.\nMeets his lord of like nature.\nGood fortune for taking action.",
+      "alternates_to": 36,
+      "commentary_header": "(4) Fourth Nine. Abundance alternates to Brilliance Injured (36)",
+      "commentary": "The first part of this line of the Yao Text is the same as that of the second line.\nThe second line is in the middle of the lower gua, while the third and fourth lines\nare in the middle of the accomplished gua; thus, the situation of the fourth line is\nsimilar to that of the second line. The fourth line does not correspond with the\nbottom line. They are both yang lines, and their situations are the same. The\nbottom line thinks of the fourth line as “his corresponding lord.\n” The fourth\nplace considers the yang element at the bottom as “his lord of like nature.\n”\nDuring the time of darkness, seeking a positive companion and taking productive\naction will bring good fortune."
+    },
+    "5": {
+      "position": 5,
+      "label": "Fifth Six",
+      "verse": "Brilliant persons come around.\nThere is congratulation and praise.\nGood fortune.\nGood fortune of the fifth six.\nThere is congratulation and blessing.",
+      "alternates_to": 49,
+      "commentary_header": "(5) Fifth Six. Abundance alternates to Abolishing the Old (49)",
+      "commentary": "The fifth line is the host of the gua. It is the supreme place of a king. This is the\nking whom King Wen mentions in his Decision. This line is a yin element at a\nyang place, suggesting that it is magnanimous, gentle, and humble. For that\nreason, brilliant persons are willing to gather around. Thus “congratulation and\npraise” are in order. In seeking abundance, a leader should be magnanimous,\ngentle, and humble and respect those who are brilliant and able."
+    },
+    "6": {
+      "position": 6,
+      "label": "Top Six",
+      "verse": "Abundant, his house.\nSheltering his household,\nPeers through his gate.\nSo quiet, no people.\nThree years, he does not appear.\nMisfortune.\nAbundance, his household.\nIt is like floating in Heaven.\nPeers through his gate.\nSo quiet, no people.\nHe keeps himself away from others.\nSIGNIFICANCE\nThe name of the gua is Abundance, yet a gloomy atmosphere overwhelms the\nlines. This gua reminds us that after abundance there is a decline. One should\ntreasure and enjoy a time of abundance. When thunder and lightning act\ntogether, there is tremendous energy and explosive sound. Afterward, ominous\nquiet descends. The sound and the light do not last long. Based on this natural\nphenomenon, the ancient Chinese considered how to slow down the process of\ndecline after extreme abundance.\nA decline after extreme abundance is the law of Nature, like the waxing and\nwaning of the moon. However, in human affairs we can delay the coming of\ndecline by careful management. When a relationship or a business is in a period\nof abundance and prosperity, great caution should be taken to prevent\ndisharmony and overdoing. People become used to the easy situation, but they\nmay neglect the law of cause and effect.\nThe text of this gua is difficult to translate into modern language. The ancient\ntext was inscribed on bamboo slips, and the ancient sage simplified it as much as\nhe could to express its full meaning. Every character is equivalent to the content\nof a whole sentence. There are eight instances where the word “his” is used in\nthe Yao Text and four times that it is said that the sun is at noon, one in the\nDecision and three in the Yao Text. They echo each other. What is being spoken\nof here? The host of the gua is the yielding line at the fifth place. This is what\nKing Wen’s Decision refers to: “The king has reached this point. Do not worry.\nBe like the sun at noon.\n”\nDuring King Wen’s sitting in stillness, he meditated upon abundance. He\nrealized that after abundance there would be a decline. When a king has\nabundance, he should not worry about decline. To the contrary, he should share\nhis abundance with his people without delay because the sun at noon does not\nlast very long. The Duke of Zhou describes how the abundance of the Shang\ndynasty was masked by its tyranny as the sun’s light is blocked by a screen and\ncurtains. Because King Wen was magnanimous and humble, brilliant persons\nwere willing to gather around him. Thus he enjoyed good fortune. The Tyrant of\nShang, on the other hand, confined his abundance to his own palace; he cared\nnot for his people. Peering through his gate, he saw nothing of people’s suffering\nand hardship. Misfortune was in store for the tyrant.",
+      "alternates_to": 30,
+      "commentary_header": "(6) Top Six. Abundance alternates to Brightness (30)",
+      "commentary": "The topmost line is in a bad situation, at the end of the action. It is the topmost\nline of the accomplished gua, Abundance, and the topmost line of the upper gua,\nThunder. There is no room for further advance. Its abundance is confined in a\nhouse in the dark. As a yin element he is reserved, peering through doors. For\n“three years” he sees nothing. Three years represents a period of time, the\nnumber “three” deriving from the fact that the topmost line is the third line of the\nupper gua. The misfortune of the topmost line is that he keeps himself apart from\nothers either through arrogance and imperiousness or by wallowing in luxury\nand pleasure.\n56"
+    }
+  }
+}
