@@ -10,6 +10,8 @@ import { gapToPerfectAlternation } from "./balance.js";
 import { phraseToMeihuaNumbers, polarityMovementToLine } from "./phrase-hash.js";
 import { checkIntentionCooldown, intentionKey } from "./cooldown.js";
 import { drawMeihuaLegacy } from "./meihua.js";
+import { monthElementFromDate } from "./meihua-calendar.js";
+import { computeMeihuaTimeline, seasonalStrengthFromElement } from "./meihua-ti-yong.js";
 import { computeReading } from "./reading.js";
 
 const pkgRoot = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -121,5 +123,26 @@ describe("performance", () => {
     }
     const elapsed = (performance.now() - start) / 200;
     expect(elapsed).toBeLessThan(20);
+  });
+});
+
+describe("mingyu veracity upgrades", () => {
+  it("detects Earth transition months via solar branch", () => {
+    expect(monthElementFromDate(new Date("2026-04-15T12:00:00"))).toBe("Earth");
+    expect(seasonalStrengthFromElement("Earth", "Earth").state).toContain("Wang");
+    expect(seasonalStrengthFromElement("Earth", "Metal").state).toContain("Xiang");
+  });
+
+  it("computes 3-stage meihua timeline with counter-evidence", () => {
+    const tl = computeMeihuaTimeline(
+      [1, 1, 1, 0, 1, 0],
+      [1, 1, 0, 1, 0, 1],
+      [0, 1, 1, 0, 1, 0],
+      [1],
+      "Metal",
+    );
+    expect(tl.slots).toHaveLength(4);
+    expect(tl.trend.length).toBeGreaterThan(3);
+    expect(tl.canonicalMeihua).toBe(true);
   });
 });

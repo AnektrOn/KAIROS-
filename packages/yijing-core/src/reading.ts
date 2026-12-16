@@ -1,7 +1,8 @@
 import { computeYinYangBalance } from "./balance.js";
 import { bitsToHexInfo } from "./hex-cache.js";
 import { analyzeLines } from "./line-algebra.js";
-import { computeTiYong, seasonalStrengthFromElement } from "./meihua-ti-yong.js";
+import { computeMeihuaTimeline, computeTiYong, seasonalStrengthFromElement } from "./meihua-ti-yong.js";
+import { monthElementFromDate } from "./meihua-calendar.js";
 import { selectZhuXiFocus } from "./zhu-xi.js";
 import type { CoreReading, LineValue } from "./types.js";
 
@@ -61,6 +62,14 @@ export function computeReading(
     );
     ti_yong_meihua = { ...ti_yong_meihua, seasonal_strength: ss };
   }
+  const activeSeasonElement = options.seasonElement ?? monthElementFromDate(now);
+  const meihua_timeline = computeMeihuaTimeline(
+    primBits,
+    nucBits,
+    mutating.length ? transBits : null,
+    mutating,
+    activeSeasonElement,
+  );
 
   return {
     timestamp: now.toISOString(),
@@ -83,5 +92,6 @@ export function computeReading(
     inverse,
     line_algebra,
     zhu_xi_focus,
+    meihua_timeline: meihua_timeline as unknown as Record<string, unknown>,
   };
 }

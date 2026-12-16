@@ -76,5 +76,6 @@ export interface CoreReading {
   inverse: HexagramInfo;
   line_algebra: LineAlgebraRow[];
   zhu_xi_focus: ZhuXiFocus;
+  meihua_timeline?: Record<string, unknown> | null;
   meihua_meta?: Record<string, unknown>;
 }

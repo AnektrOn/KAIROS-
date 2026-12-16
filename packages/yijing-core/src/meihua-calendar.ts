@@ -30,12 +30,49 @@ const JIEQI_SEASON_ELEMENT: Record<string, string> = {
   大寒: "Water",
 };
 
+const BRANCH_TO_ELEMENT: Record<string, string> = {
+  寅: "Wood",
+  卯: "Wood",
+  巳: "Fire",
+  午: "Fire",
+  辰: "Earth",
+  戌: "Earth",
+  丑: "Earth",
+  未: "Earth",
+  申: "Metal",
+  酉: "Metal",
+  亥: "Water",
+  子: "Water",
+};
+
 export function shichenFromDate(dt: Date): number {
   return Math.floor((dt.getHours() + 1) / 2) % 12 || 12;
 }
 
 export function seasonElementFromJieqi(name: string): string {
   return JIEQI_SEASON_ELEMENT[name] ?? "Earth";
+}
+
+export function monthElementFromBranch(branch: string): string {
+  return BRANCH_TO_ELEMENT[branch] ?? "Earth";
+}
+
+export function monthBranchFromDate(dt: Date = new Date()): string {
+  const solar = Solar.fromYmdHms(
+    dt.getFullYear(),
+    dt.getMonth() + 1,
+    dt.getDate(),
+    dt.getHours(),
+    dt.getMinutes(),
+    dt.getSeconds(),
+  );
+  const eight = solar.getLunar().getEightChar();
+  const monthPillar: string = eight.getMonth();
+  return monthPillar[1] ?? "子";
+}
+
+export function monthElementFromDate(dt: Date = new Date()): string {
+  return monthElementFromBranch(monthBranchFromDate(dt));
 }
 
 export interface LunarMeihuaBasis {
@@ -45,6 +82,7 @@ export interface LunarMeihuaBasis {
   shichen: number;
   basis: string;
   jieqi: string;
+  monthBranch: string;
   lunarYear: number;
   lunarMonth: number;
   lunarDay: number;
@@ -67,7 +105,9 @@ export function getLunarMeihuaBasis(
   );
   const lunar = solar.getLunar();
   const jieqi = lunar.getJieQi() || lunar.getPrevJieQi()?.getName() || "冬至";
-  const seasonElement = seasonElementFromJieqi(jieqi);
+  const monthPillar: string = lunar.getEightChar().getMonth();
+  const monthBranch = monthPillar[1] ?? "子";
+  const seasonElement = monthElementFromBranch(monthBranch);
 
   const lunarYear = lunar.getYear();
   const lunarMonth = Math.abs(lunar.getMonth());
@@ -103,6 +143,7 @@ export function getLunarMeihuaBasis(
     shichen,
     basis,
     jieqi,
+    monthBranch,
     lunarYear,
     lunarMonth,
     lunarDay,

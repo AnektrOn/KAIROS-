@@ -3,6 +3,7 @@ import { drawLinesFromBreath, type BreathCycle } from "./breath-lines.js";
 import { drawLines } from "./draw.js";
 import { drawYarrowFromCuts } from "./yarrow-stalk.js";
 import { drawMeihua, drawMeihuaLegacy } from "./meihua.js";
+import { monthElementFromDate } from "./meihua-calendar.js";
 import { phraseToMeihuaNumbers, polarityMovementToLine } from "./phrase-hash.js";
 import { rhythmToMeihuaNumbers } from "./rhythm-meihua.js";
 import { computeReading } from "./reading.js";
@@ -155,11 +156,13 @@ export function buildEngineReading(
         ? "meihua"
         : input.method;
 
+  const dt = input.instant ? new Date(input.instant) : new Date();
   const core = computeReading(resolved.lines, {
     method: drawMethod,
     question: input.intention ?? "",
     lineNotes: input.lineNotes as Record<string, string> | undefined,
-    seasonElement: resolved.seasonElement,
+    seasonElement: resolved.seasonElement ?? monthElementFromDate(dt),
+    now: dt,
   });
 
   if (resolved.meihuaMeta) {

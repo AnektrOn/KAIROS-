@@ -19,25 +19,27 @@
     "@kairos/yijing-contracts": "workspace:*",
     "@kairos/yijing-core": "workspace:*",
     "@kairos/yijing-ui-labels": "workspace:*",
-    "lunar-javascript": "^1.7.2",
     "dexie": "^4.0.11",
     "dexie-react-hooks": "^1.1.7",
+    "lunar-javascript": "^1.7.2",
     "next": "15.5.29",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "three": "^0.187.0",
     "uuid": "^11.0.3",
     "zod": "^3.24.1"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.49.1",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
+    "@types/three": "^0.187.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
-    "@eslint/eslintrc": "^3",
-    "@playwright/test": "^1.49.1"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }

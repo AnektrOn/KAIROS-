@@ -1,8 +1,12 @@
 "use client";
 
 import type { DiagnosticBundleDto } from "@kairos/yijing-contracts";
-import type { EngineReading } from "@kairos/yijing-core/browser";
-import { UI_RELATION_LABELS } from "@kairos/yijing-ui-labels";
+import type { EngineReading, MeihuaTimeline } from "@kairos/yijing-core/browser";
+import {
+  UI_RELATION_LABELS,
+  formatHexagramHeadline,
+  getHexagramFr,
+} from "@kairos/yijing-ui-labels";
 
 const ELEMENT_FR: Record<string, string> = {
   Wood: "Bois",
@@ -13,19 +17,30 @@ const ELEMENT_FR: Record<string, string> = {
 };
 
 const SEASON_FR: Record<string, string> = {
-  Spring: "Printemps",
-  Summer: "Été",
-  Autumn: "Automne",
-  Winter: "Hiver",
+  Spring: "printemps",
+  Summer: "été",
+  Autumn: "automne",
+  Winter: "hiver",
+  Printemps: "printemps",
+  Été: "été",
+  Automne: "automne",
+  Hiver: "hiver",
+  "Saison Bois": "saison Bois",
+  "Saison Feu": "saison Feu",
+  "Inter-saison Terre": "inter-saison Terre",
+  "Saison Métal": "saison Métal",
+  "Saison Eau": "saison Eau",
 };
 
-const STATE_FR: Record<string, string> = {
-  Wang: "à son apogée",
-  Xiang: "nourri",
-  Xiu: "au repos",
-  Qiu: "en retrait",
-  Si: "affaibli",
-};
+function normalizeStateFr(raw?: string): string | undefined {
+  if (!raw) return undefined;
+  if (raw.startsWith("Wang")) return "à son apogée";
+  if (raw.startsWith("Xiang")) return "soutenu";
+  if (raw.startsWith("Xiu")) return "au repos";
+  if (raw.startsWith("Qiu")) return "en retrait";
+  if (raw.startsWith("Si")) return "affaibli";
+  return raw;
+}
 
 function weatherFromBlocks(bundle: DiagnosticBundleDto): string | null {
   const w = bundle.blocks.find((b) => b.id === "strategic_weather");
@@ -44,10 +59,10 @@ function forceOneLiner(reading: EngineReading): string | null {
     UI_RELATION_LABELS[ty.present_relation.code] ?? ty.present_relation.code;
   const ti = ELEMENT_FR[ty.ti_element ?? ""] ?? ty.ti_element;
   const yong = ELEMENT_FR[ty.yong_element ?? ""] ?? ty.yong_element;
-  const season = SEASON_FR[ty.seasonal_strength?.season ?? ""] ?? ty.seasonal_strength?.season;
-  const state = STATE_FR[ty.seasonal_strength?.state ?? ""] ?? ty.seasonal_strength?.state;
+  const season = SEASON_FR[ty.seasonal_strength?.season ?? ""] ?? ty.seasonal_strength?.season?.toLowerCase();
+  const state = normalizeStateFr(ty.seasonal_strength?.state);
   const seasonBit =
-    season && state ? ` · saison ${season.toLowerCase()} (${state})` : "";
+    season && state ? ` · ${season} (${state})` : "";
   return `${rel} — toi (${ti}) face à la situation (${yong})${seasonBit}.`;
 }
 
@@ -60,15 +75,43 @@ export function ReadingResultSummary({
 }) {
   const weather = weatherFromBlocks(bundle);
   const force = forceOneLiner(reading);
+  const hexFr = getHexagramFr(reading.primary.number);
+  const transFr = reading.transformed
+    ? getHexagramFr(reading.transformed.number)
+    : undefined;
+  const timeline = (reading.meihua_timeline ?? null) as MeihuaTimeline | null;
 
   return (
     <section className="mirai-card space-y-4 p-5">
       <div>
-        <p className="calm-kicker text-kairos-yang">Ton tirage</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="calm-kicker text-kairos-yang">Ton tirage</p>
+          {hexFr && (
+            <span className="rounded-full bg-[#EFECE4] px-2.5 py-0.5 text-[11px] font-medium text-kairos-yang">
+              {hexFr.theme}
+            </span>
+          )}
+        </div>
         <h2 className="calm-serif mt-1 text-xl font-medium leading-snug text-kairos-text">
-          Hexagramme {reading.primary.number}
+          {formatHexagramHeadline(reading.primary.number, reading.primary.title)}
         </h2>
-        <p className="mt-2 text-sm leading-relaxed text-kairos-text/90">{bundle.whereYouAre}</p>
+        {hexFr && (
+          <p className="mt-2 text-sm leading-relaxed text-kairos-text/95">{hexFr.mindset}</p>
+        )}
+        {hexFr && (
+          <p className="mt-1 text-xs leading-relaxed text-kairos-muted">{hexFr.stance}</p>
+        )}
+        {transFr && reading.transformed && (
+          <p className="mt-3 text-xs text-kairos-yin">
+            Si la bascule se tient :{" "}
+            <span className="font-medium text-kairos-text">
+              {formatHexagramHeadline(reading.transformed.number, reading.transformed.title)}
+            </span>
+            {" · "}
+            {transFr.theme}
+          </p>
+        )}
+        <p className="mt-3 text-sm leading-relaxed text-kairos-text/90">{bundle.whereYouAre}</p>
       </div>
 
       {weather && (
@@ -83,6 +126,18 @@ export function ReadingResultSummary({
           <span className="font-medium text-kairos-yang">Rapport de force — </span>
           {force}
         </p>
+      )}
+
+      {timeline && (
+        <div className="rounded-lg border border-kairos-line bg-[#FAF8F3] px-3 py-2.5 text-xs space-y-1 text-kairos-text/90">
+          <p>
+            <span className="font-medium text-kairos-yang">Trajectoire 3 temps : </span>
+            {timeline.trend}
+          </p>
+          {timeline.counterEvidenceFr[0] && (
+            <p className="text-kairos-mutant">{timeline.counterEvidenceFr[0]}</p>
+          )}
+        </div>
       )}
 
       <div className="space-y-2 border-t border-kairos-line pt-4">

@@ -4,7 +4,13 @@ import type { DiagnosticBundleDto, ReadingNarrative } from "@kairos/yijing-contr
 
 type Syn = ReadingNarrative | DiagnosticBundleDto;
 
-const HIDDEN_BLOCK_IDS = new Set(["strategic_weather", "whereYouAre", "source_excerpt"]);
+const HIDDEN_BLOCK_IDS = new Set([
+  "strategic_weather",
+  "whereYouAre",
+  "source_excerpt",
+  "meihua_trajectory",
+  "hidden_engine",
+]);
 
 export function SynthesisBlocks({ synthesis }: { synthesis: Syn }) {
   const extras =

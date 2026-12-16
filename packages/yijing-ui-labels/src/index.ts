@@ -1,3 +1,5 @@
+export * from "./hexagrams-fr.js";
+
 export const CONTEXTS = [
   { id: "decision" as const, label: "Décision & Projet", icon: "◇" },
   { id: "relational" as const, label: "Relationnel", icon: "◎" },

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MiraiDepthLayer } from "@/components/MiraiMotif";
 import { LandingNav } from "./LandingNav";
 import { LandingFAQ } from "./LandingFAQ";
+import { LandingHero } from "./LandingHero";
 import { FEATURES, PRICING, LANDING_FAQ, PAIN_POINTS } from "./landing-data";
 
 function faqSchema() {
@@ -47,8 +48,9 @@ function LandingBody() {
     <div className="relative z-10 min-h-dvh">
       <LandingNav />
 
+      <LandingHero />
+
       <article className="mx-auto max-w-6xl">
-        <HeroSection />
         <ProblemSection />
         <TldrSection />
         <FeaturesSection />
@@ -59,85 +61,6 @@ function LandingBody() {
         <LandingFooter />
       </article>
     </div>
-  );
-}
-
-function HeroSection() {
-  return (
-    <section className="px-4 pb-16 pt-8 md:px-8 md:pb-24 md:pt-12 lg:grid lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-12 lg:pb-32 lg:pt-16">
-      <div className="lg:col-span-6 lg:text-left">
-        <HeroEyebrow />
-        <h1 className="calm-serif mt-5 text-4xl font-medium leading-[1.08] tracking-tight text-kairos-text md:text-5xl lg:text-6xl">
-          Une décision vous attend
-          <span className="block text-kairos-yang">et tout reste flou.</span>
-        </h1>
-        <p className="mt-6 max-w-xl text-base leading-relaxed text-kairos-muted md:text-lg">
-          Vous retournez la question sans fin. Les avis se contredisent. Attendre coûte de
-          l&apos;énergie ; foncer sans carte coûte du regret.{" "}
-          <span className="text-kairos-text">
-            KAIROS pose un miroir structuré — Yi Jing et BaZi calculés sur votre appareil — pour
-            voir où ça coince avant d&apos;agir.
-          </span>
-        </p>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center lg:justify-start">
-          <Link
-            href="/signup"
-            className="calm-btn-primary group inline-flex items-center justify-center gap-2 px-8 py-3.5 text-sm"
-          >
-            Sortir de la boucle — gratuit
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-xs transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-x-0.5 group-hover:-translate-y-px">
-              ↗
-            </span>
-          </Link>
-          <Link href="/subscribe" className="calm-btn-ghost px-8 py-3.5 text-sm text-center">
-            Découvrir Kairos+
-          </Link>
-        </div>
-        <p className="mt-4 text-[11px] text-kairos-muted">
-          Sans carte bancaire · Tirages locaux ·{" "}
-          <Link href="/app" className="underline hover:text-kairos-text">
-            Ouvrir l&apos;app
-          </Link>
-        </p>
-      </div>
-
-      <div className="relative mt-12 hidden md:block lg:col-span-6 lg:mt-0">
-        <HeroVisual />
-      </div>
-    </section>
-  );
-}
-
-function HeroVisual() {
-  return (
-    <div className="bezel-shell mx-auto max-w-md rounded-[2rem] p-2 lg:max-w-none">
-      <div className="bezel-inner space-y-4 rounded-[calc(2rem-0.5rem)] p-6 md:p-8">
-        <p className="calm-kicker text-kairos-yang">Avant / après</p>
-        <p className="calm-serif text-2xl text-kairos-text">De la brume à la carte</p>
-        <p className="text-sm text-kairos-muted">
-          Posture nommée, point de levier visible, prochaines pistes — pas une réponse imposée par
-          un oracle.
-        </p>
-        <div className="grid grid-cols-2 gap-3">
-          <div className="calm-card-inset p-3 text-xs">
-            <span className="text-kairos-muted">Hexagramme</span>
-            <p className="calm-serif mt-1 text-lg">#14</p>
-          </div>
-          <div className="calm-card-inset p-3 text-xs">
-            <span className="text-kairos-muted">Yang</span>
-            <p className="mt-1 font-medium text-kairos-yang">68 %</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function HeroEyebrow() {
-  return (
-    <p className="calm-kicker inline-flex rounded-full border border-kairos-glass bg-[#FCFBF8]/88 px-4 py-1.5 shadow-sm backdrop-blur-md">
-      Quand la décision bloque
-    </p>
   );
 }
 
